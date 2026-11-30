@@ -192,6 +192,8 @@ Websites with lists of relays and their performance/health:
 - [Flora](https://github.com/shawnyeager/flora-extension)![stars](https://img.shields.io/github/stars/shawnyeager/flora-extension.svg?style=social) - Browser extension for Nostr media discovery.
 - [FONY](https://github.com/wadadawadada/fony)![stars](https://img.shields.io/github/stars/wadadawadada/fony.svg?style=social) - Browser-based internet radio and music player with Nostr sign-in, NIP-51 favorites and NIP-38 now-listening.
   - [fony.fun](https://fony.fun/) - live instance
+- [WaveFunc Radio](https://github.com/zeSchlausKwab/wavefunc)![stars](https://img.shields.io/github/stars/zeSchlausKwab/wavefunc.svg?style=social) - Decentralized internet radio directory & live player on Nostr (40,000+ stations) across Web, Terminal (`wf`), Desktop, and Android. [⚡ zap](https://nostr.net/grant/?zap=schlauskwab@minibits.cash)
+  - [wavefunc.live](https://wavefunc.live/) - live instance
 
 
 ### Mobile
@@ -265,7 +267,8 @@ Websites with lists of relays and their performance/health:
 - [Docstr](https://github.com/sepehr-safari/docstr) - Collaborative Documents (Google Docs Alternative)
   - [docstr.app](https://docstr.app) - live instance
 - [Dtan](https://github.com/v0l/dtan)![stars](https://img.shields.io/github/stars/v0l/dtan.svg?style=social) - Distributed Torrent Archive on Nostr - A self-replicating torrent index built on Nostr protocol.
-- [earthly](https://github.com/moogmodular/earthly)![stars](https://img.shields.io/github/stars/moogmodular/earthly.svg?style=social) - A social geojson editor with maps on Nostr
+- [Earthly](https://github.com/zeSchlausKwab/earthly)![stars](https://img.shields.io/github/stars/zeSchlausKwab/earthly.svg?style=social) - Collaborative GeoJSON map editor, atlases, field sightings, and geographic stories built on Nostr (Web & Android). [⚡ zap](https://nostr.net/grant/?zap=schlauskwab@minibits.cash)
+  - [earthly.city](https://earthly.city/) - live instance
 - [electron-nostr](https://github.com/wds4/electron-react-boilerplate-nostr)![stars](https://img.shields.io/github/stars/wds4/electron-react-boilerplate-nostr?style=social) - A bare-bones desktop nostr client using electron-react-boilerplate. The goal is to be an easy template for people to experiment with different ideas on decentralized ratings, reputation, and web of trust
 - [emon](https://github.com/sebastiaanwouters/emon)![stars](https://img.shields.io/github/stars/sebastiaanwouters/emon.svg?style=social) - Encrypted DMs over nostr with lightning payments integrated (WIP).
 - [Fevela](https://github.com/dtonon/fevela)![stars](https://img.shields.io/github/stars/dtonon/fevela.svg?style=social) - A Nostr social client with an innovative interface that gives you back full control of your attention and time.
