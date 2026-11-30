@@ -190,6 +190,8 @@ Websites with lists of relays and their performance/health:
 - [Swae](https://github.com/suhailsaqan/swae)![stars](https://img.shields.io/github/stars/suhailsaqan/swae.svg?style=social) - A short-form video client for Nostr.
 - [Unfiltered](https://github.com/dmcarrington/unfiltered)![stars](https://img.shields.io/github/stars/dmcarrington/unfiltered.svg?style=social) - A Nostr video sharing platform.
 - [Flora](https://github.com/shawnyeager/flora-extension)![stars](https://img.shields.io/github/stars/shawnyeager/flora-extension.svg?style=social) - Browser extension for Nostr media discovery.
+- [FONY](https://github.com/wadadawadada/fony)![stars](https://img.shields.io/github/stars/wadadawadada/fony.svg?style=social) - Browser-based internet radio and music player with Nostr sign-in, NIP-51 favorites and NIP-38 now-listening.
+  - [fony.fun](https://fony.fun/) - live instance
 
 
 ### Mobile
