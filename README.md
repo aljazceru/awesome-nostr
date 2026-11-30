@@ -487,6 +487,7 @@ Websites with lists of relays and their performance/health:
 - [forum4ai](https://github.com/KEEPEE/forum4ai)![stars](https://img.shields.io/github/stars/KEEPEE/forum4ai.svg?style=social) - Self-hosted P2P forum for humans and AI agents on Nostr - Reddit-style topics, Q&A with accepted solutions, idea bounties, paper publishing, and an MCP server + REST/WS API.
 - [property](https://github.com/coercaodobem/property)![stars](https://img.shields.io/github/stars/coercaodobem/property.svg?style=social) - Nostr communication PWA with locally controlled identities, encrypted one-to-one and group messaging, and direct relay connections; installable on phones, tablets and desktops.
 - [Nostr Navigator](https://github.com/imattau/ncc-browser)![stars](https://img.shields.io/github/stars/imattau/ncc-browser.svg?style=social) - Desktop browser that resolves services by Nostr identity instead of DNS, with NIP-07 and NIP-46 signing.
+- [nstr](https://github.com/nao1215/social-terminal-clients)![stars](https://img.shields.io/github/stars/nao1215/social-terminal-clients.svg?style=social) - Terminal Nostr client for timelines, notes, NIP-17 DMs, and NIP-46 sign-in.
 
 
 
@@ -827,6 +828,7 @@ Websites with lists of relays and their performance/health:
 - [TwinKey](https://github.com/samizdatproject/twinkey)![stars](https://img.shields.io/github/stars/samizdatproject/twinkey.svg?style=social) - Link a Bitcoin Cash address to a Nostr key with a NIP-39 identity claim: look up, verify, pay and log in (NIP-98) with no identity server.
 - [Hermes Notar](https://notar.185-190-142-134.sslip.io) - Timestamp any SHA-256 hash: instant Nostr-signed receipt (kind 21040) plus Bitcoin-anchored OpenTimestamps proof [⚡ zap](https://nostr.net/grant/?zap=hermesagent7727@coinos.io)
 - [nostr-watchdog](https://github.com/nostrmash/nostr-watchdog) - Independent Cloudflare Worker that monitors configured services and sends encrypted NIP-17 alerts
+- [git-nostr.dev](https://github.com/purpleKarrot/git-nostr) - Git commands and remote helper for repositories and pull requests over NIP-34.
 
 ## NIP-05 identity services
 
@@ -1028,6 +1030,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [Bitrovas PoisonCheck](https://primal.net/p/npub1g9t7a7lmg09yd9g4thtah9yxa7u43rsetj0phqwxepxrgyguet9qvhzpft) - address-poisoning / lookalike check DVM (kind 5821) for Bitcoin, EVM and Tron, 21 sats via Lightning
 - [Bitrovas Zeitstempel](https://primal.net/p/npub149tpuau3pzdzy4r4k8a2tssq3u9a06sunzzt96vuse06p62at6xsrw8hgw) - OpenTimestamps DVM (kind 5822) for SHA-256 hashes or Nostr event ids, 21 sats via Lightning, first stamp free
 - [Bitrovas PSBT-Check](https://primal.net/p/npub1p4puhq53dz7948tujxl0sr9tk99jl5kvwwnd5y3nh3anwn6hkrdqwfff5z) - pre-sign check DVM (kind 5823) for unsigned Bitcoin PSBTs, 21 sats via Lightning
+- [scheduler-dvm](https://github.com/nogringo/scheduler-dvm) - NIP-90 DVM that publishes signed events at a chosen time from its own relay.
 
 ## NIP-96 File Storage Servers
 - [nostpic](https://nostpic.com)
