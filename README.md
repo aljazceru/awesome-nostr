@@ -493,6 +493,7 @@ Websites with lists of relays and their performance/health:
 - [property](https://github.com/coercaodobem/property)![stars](https://img.shields.io/github/stars/coercaodobem/property.svg?style=social) - Nostr communication PWA with locally controlled identities, encrypted one-to-one and group messaging, and direct relay connections; installable on phones, tablets and desktops.
 - [Nostr Navigator](https://github.com/imattau/ncc-browser)![stars](https://img.shields.io/github/stars/imattau/ncc-browser.svg?style=social) - Desktop browser that resolves services by Nostr identity instead of DNS, with NIP-07 and NIP-46 signing.
 - [nstr](https://github.com/nao1215/social-terminal-clients)![stars](https://img.shields.io/github/stars/nao1215/social-terminal-clients.svg?style=social) - Terminal Nostr client for timelines, notes, NIP-17 DMs, and NIP-46 sign-in.
+- [revive](https://github.com/shrec/LinuxPhone)![stars](https://img.shields.io/github/stars/shrec/LinuxPhone.svg?style=social) - Linux for old Android phones with a Nostr app market: Zapstore (NIP-82) catalog, web-of-trust NIP-22 reviews, and sandboxed installs.
 
 
 
