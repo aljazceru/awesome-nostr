@@ -318,7 +318,6 @@ Websites with lists of relays and their performance/health:
   - [lumina.rocks](https://lumina.rocks/)
 - [lunar.ninja](https://lunar.ninja/) - A tribute and reboot of the original astral.ninja Nostr web client.
 - [keychat](https://github.com/keychat-io/keychat-app)![stars](https://img.shields.io/github/stars/keychat-io/keychat-app.svg?style=social) - Chat app built on nostr with bitcoin and ecash support
-- [mapstr](https://mapstr.xyz/) - Find local businesses which accept BTC and add reviews to those businesses as a customer. Allows ability to receive Zaps for your reviews. You can also add Nostr notes with coordinates which allows them to be mapped to your location.
 - [Member](https://github.com/memberapp/memberapp.github.io)![stars](https://img.shields.io/github/stars/memberapp/memberapp.github.io.svg?style=social) - Progressive Web App Client. Works on desktop and mobile.
 - [Memestr](https://github.com/AaruBama/memestr)![stars](https://img.shields.io/github/stars/AaruBama/memestr.svg?style=social) - nostr hub for memes.
 - [MeShell](https://github.com/BEEBSDONE/MeShell_Nodejs)![stars](https://img.shields.io/github/stars/BEEBSDONE/MeShell_Nodejs.svg?style=social) - Web, iOS, and Android blog type client destined to publish articles and researches for independent journalists.
@@ -360,7 +359,7 @@ Websites with lists of relays and their performance/health:
 - [nostr.time](https://github.com/coracle-social/nostrtime)![stars](https://img.shields.io/github/stars/coracle-social/nostrtime.svg?style=social) - A calendar app built on nostr
 - [nostras](https://nostras.app) - A Nostr PWA client backed by its own self-hosted relay + AI-DVM compute (NIP-90 summarize/translate/ask, NIP-50 search, NWC zaps) 
   - [app.nostras.app](https://app.nostras.app) - live instance
-- [Nostree](https://github.com/gzuuus/linktr-nostr)![stars](https://img.shields.io/github/stars/gzuuus/linktr-nostr.svg?style=social) - [nostree.me](https://nostree.me) A Nostr-based application linktree-style to create, manage and discover link lists, show notes and other stuff.
+- [Nostree](https://github.com/gzuuus/linktr-nostr)![stars](https://img.shields.io/github/stars/gzuuus/linktr-nostr.svg?style=social) - A Nostr-based application linktree-style to create, manage and discover link lists, show notes and other stuff.
 - [NostrEmitter](https://github.com/cmdruid/nostr-emitter)![stars](https://img.shields.io/github/stars/cmdruid/nostr-emitter.svg?style=social) - Simple E2E encrypted client and EventEmitter object
 - [Nostribe.com](https://github.com/sepehr-safari/nostribe-web-client) ![stars](https://img.shields.io/github/stars/sepehr-safari/nostribe-web-client.svg?style=social) - Nostr client web app built with Next.js 13 and TypeScript.
 - [AllSocial.me](https://allsocial.me/) - Linktree-like application for social media links based on nostr.
@@ -421,8 +420,6 @@ Websites with lists of relays and their performance/health:
   - [snort.social](https://snort.social)
 - [Streakstr](https://github.com/theakash04/Streakstr)![stars](https://img.shields.io/github/stars/theakash04/Streakstr.svg?style=social) - A daily activity tracker for Nostr. Post every day to keep your streak alive, monitored automatically by a behind-the-scenes bot.
   - [streakstr.online](https://streakstr.online/) - live instance
-- [Swarmstr](https://github.com/ptrio42/swarmstr.com)![stars](https://img.shields.io/github/stars/ptrio42/swarmstr.com.svg?style=social)  - Your knowledge hub for curious minds
-  - [Swarmstr](https://swarmstr.com) - live instance
 - [Tamga](https://github.com/erdaltoprak/tamga)![stars](https://img.shields.io/github/stars/erdaltoprak/tamga.svg?style=social) - An offline first nostr contact & profile manager for iOS!
 - [Tides](https://github.com/arbadacarbayk/tides)![stars](https://img.shields.io/github/stars/arbadacarbayk/tides.svg?style=social) - Chrome Extension Messenger with a hotlink for Noderunners Radio Stream
 - [Tollbooth-DPYC](https://github.com/lonniev/dpyc-oracle) - Tollbooth DPYC is a network state ecosystem for Bitcoin entrepreneurs who monetize their MCP services according to the Don't Pester Your Customer (DPYC) principles. 
@@ -1188,9 +1185,9 @@ Outside of nostr itself, you find the community on:
 - [expensive relay](https://github.com/fiatjaf/expensive-relay)![stars](https://img.shields.io/github/stars/fiatjaf/expensive-relay.svg?style=social) - a relay that requires payment for registration
 - [Flamingo](https://www.getflamingo.org) - Nostr browser extension with a focus on UX
 - [Hamstr](https://github.com/styppo/hamstr)![stars](https://img.shields.io/github/stars/styppo/hamstr.svg?style=social) - A twitter-style web client built with Vue.js
-  - [hamstr.to](https://hamstr.to)
 - [Heya.fund](https://github.com/verbiricha/goalz)![stars](https://img.shields.io/github/stars/verbiricha/goalz.svg?style=social) - Fund causes and goals with lightning
 - [Listr](https://github.com/sepehr-safari/listr) ![stars](https://img.shields.io/github/stars/sepehr-safari/listr.svg?style=social) - A Nostr Web Client for Making Lists.
+- [mapstr](https://github.com/vinaylalco/zapmap)![stars](https://img.shields.io/github/stars/vinaylalco/zapmap.svg?style=social) - Find local businesses which accept BTC and add reviews to those businesses as a customer. Allows ability to receive Zaps for your reviews. You can also add Nostr notes with coordinates which allows them to be mapped to your location.
 - [Mutiny](https://github.com/MutinyWallet/mutiny-web)![stars](https://img.shields.io/github/stars/MutinyWallet/mutiny-web.svg?style=social) - Self-custodial LN wallet that runs in the browser
 - [mutiny-node](https://github.com/MutinyWallet/mutiny-node)![stars](https://img.shields.io/github/stars/MutinyWallet/mutiny-node.svg?style=social) - Lightning node implementation that powers the Mutiny wallet, with NWC support.
 - [nodestr](https://github.com/Dolu89/nodestr-relay)![stars](https://img.shields.io/github/stars/Dolu89/nodestr-relay.svg?style=social) - a Node.js implementation
@@ -1208,6 +1205,7 @@ Outside of nostr itself, you find the community on:
 - [sovereign-stack](https://github.com/farscapian/sovereign-stack)![stars](https://img.shields.io/github/stars/farscapian/sovereign-stack.svg?style=social) - a tool that helps you deploy nostr relays and create self-hosted (bitcoin-only) Value4Value websites.
 - [Stackerstan](https://github.com/Stackerstan/mindmachine)![stars](https://img.shields.io/github/stars/Stackerstan/mindmachine.svg?style=social) - A decentralized organization built on Bitcoin and Nostr, implemented as a replicated state machine in Golang
 - [Stemstr](https://github.com/stemstr/Client)![stars](https://img.shields.io/github/stars/stemstr/Client.svg?style=social) - A music collaboration platform built on Nostr.
+- [Swarmstr](https://github.com/ptrio42/swarmstr.com)![stars](https://img.shields.io/github/stars/ptrio42/swarmstr.com.svg?style=social)  - Your knowledge hub for curious minds
 - [Nsec App](https://nsec.app) - Browser-based NIP-46 bunker that lets you sign events without exposing your nsec.
 - [nostrapp.link](https://github.com/nostrband/nostr-app-manager)![stars](https://img.shields.io/github/stars/nostrband/nostr-app-manager.svg?style=social) - Nostr App Manager
 - [Nostr.band](https://nostr.band) - Nostr search engine, profile and content discovery service.
