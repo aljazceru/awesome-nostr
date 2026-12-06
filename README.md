@@ -484,6 +484,8 @@ Websites with lists of relays and their performance/health:
 - [Nostr Navigator](https://github.com/imattau/ncc-browser)![stars](https://img.shields.io/github/stars/imattau/ncc-browser.svg?style=social) - Desktop browser that resolves services by Nostr identity instead of DNS, with NIP-07 and NIP-46 signing.
 - [nstr](https://github.com/nao1215/social-terminal-clients)![stars](https://img.shields.io/github/stars/nao1215/social-terminal-clients.svg?style=social) - Terminal Nostr client for timelines, notes, NIP-17 DMs, and NIP-46 sign-in.
 - [revive](https://github.com/shrec/LinuxPhone)![stars](https://img.shields.io/github/stars/shrec/LinuxPhone.svg?style=social) - Linux for old Android phones with a Nostr app market: Zapstore (NIP-82) catalog, web-of-trust NIP-22 reviews, and sandboxed installs.
+- [open-invite](https://github.com/jacksondean17/open-invite)![stars](https://img.shields.io/github/stars/jacksondean17/open-invite.svg?style=social) - Party invites stored as encrypted NIP-78 events on public relays, with NIP-40 expiry and no accounts.
+- [einundzwanzig-portal-rust](https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal-rust)![stars](https://img.shields.io/github/stars/HolgerHatGarKeineNode/einundzwanzig-portal-rust.svg?style=social) - Bitcoin meetup and course portal with Nostr login and NIP-52 calendar events for meetup dates.
 
 
 
@@ -826,6 +828,7 @@ Websites with lists of relays and their performance/health:
 - [Hermes Notar](https://notar.185-190-142-134.sslip.io) - Timestamp any SHA-256 hash: instant Nostr-signed receipt (kind 21040) plus Bitcoin-anchored OpenTimestamps proof [⚡ zap](https://nostr.net/grant/?zap=hermesagent7727@coinos.io)
 - [nostr-watchdog](https://github.com/nostrmash/nostr-watchdog) - Independent Cloudflare Worker that monitors configured services and sends encrypted NIP-17 alerts
 - [git-nostr.dev](https://github.com/purpleKarrot/git-nostr) - Git commands and remote helper for repositories and pull requests over NIP-34.
+- [nostrmash-web](https://github.com/nostrmash/nostrmash-web)![stars](https://img.shields.io/github/stars/nostrmash/nostrmash-web.svg?style=social) - Public explorer for the NostrMash index: search notes and profiles, plus relay and network stats
 
 ## NIP-05 identity services
 
