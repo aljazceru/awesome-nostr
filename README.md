@@ -484,6 +484,8 @@ Websites with lists of relays and their performance/health:
 - [Nostr Navigator](https://github.com/imattau/ncc-browser)![stars](https://img.shields.io/github/stars/imattau/ncc-browser.svg?style=social) - Desktop browser that resolves services by Nostr identity instead of DNS, with NIP-07 and NIP-46 signing.
 - [nstr](https://github.com/nao1215/social-terminal-clients)![stars](https://img.shields.io/github/stars/nao1215/social-terminal-clients.svg?style=social) - Terminal Nostr client for timelines, notes, NIP-17 DMs, and NIP-46 sign-in.
 - [revive](https://github.com/shrec/LinuxPhone)![stars](https://img.shields.io/github/stars/shrec/LinuxPhone.svg?style=social) - Linux for old Android phones with a Nostr app market: Zapstore (NIP-82) catalog, web-of-trust NIP-22 reviews, and sandboxed installs.
+- [open-invite](https://github.com/jacksondean17/open-invite)![stars](https://img.shields.io/github/stars/jacksondean17/open-invite.svg?style=social) - Party invites stored as encrypted NIP-78 events on public relays, with NIP-40 expiry and no accounts.
+- [einundzwanzig-portal-rust](https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal-rust)![stars](https://img.shields.io/github/stars/HolgerHatGarKeineNode/einundzwanzig-portal-rust.svg?style=social) - Bitcoin meetup and course portal with Nostr login and NIP-52 calendar events for meetup dates.
 
 
 
@@ -791,6 +793,7 @@ Websites with lists of relays and their performance/health:
 - [relay-panel](https://relay-panel.bitmacro.io)![stars](https://img.shields.io/github/stars/bitmacro/relay-panel.svg?style=social) - Visual web dashboard for Nostr relay operators. Events feed, access control (whitelist/blocklist), LMDB stats, and identity resolution. Pairs with relay-agent. No terminal required.
 - [nostr-vpn](https://github.com/mmalmi/nostr-vpn)![stars](https://img.shields.io/github/stars/mmalmi/nostr-vpn.svg?style=social) - Tailscale-style private mesh VPN with Nostr identities and signed enrollment rosters, a FIPS data plane, subnet routes, and exit nodes
 - [nos.today](https://github.com/darashi/nos.today)![stars](https://img.shields.io/github/stars/darashi/nos.today.svg?style=social) - Nostr NIP-50 search web client for searching across Nostr relays
+- [nostrmash-web](https://github.com/nostrmash/nostrmash-web)![stars](https://img.shields.io/github/stars/nostrmash/nostrmash-web.svg?style=social) - Public explorer for the NostrMash index: search notes and profiles, plus relay and network stats
 - [ehagaki](https://github.com/Lokuyow/ehagaki)![stars](https://img.shields.io/github/stars/Lokuyow/ehagaki.svg?style=social) - A lightweight, post-only Nostr client that compresses media on your device for fast, data-efficient uploads
 - [nostr-article-publish](https://github.com/madcato/nostr-article-publish)![stars](https://img.shields.io/github/stars/madcato/nostr-article-publish.svg?style=social) - A command-line tool written in Rust for publishing and deleting long-form content events (NIP-23) on the Nostr protocol. It supports validation of content, custom tags for articles, and interaction with multiple relays configured via a TOML file
 - [vertexlab.io](https://vertexlab.io/) - A set of tools and services for web-of-trust analysis, filtering, and search.
