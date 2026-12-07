@@ -8,8 +8,7 @@ nostr.net services [start.nostr.net](https://start.nostr.net) || [relay.nostr.ne
 ### Apps
 - [Zapstore](https://zapstore.dev/) - A truly open app store [⚡ zap](https://nostr.net/grant/?zap=zapstore@rizful.com)
 - [Hivetalk](https://honey.hivetalk.org/) - Nostr + Lightning Video Conferencing [⚡ zap](https://nostr.net/grant/?zap=hivetalkorg@coinos.io)
-- [Cloud Atlas OS](https://cloudatlasos.org) - Free, peer-to-peer superapp on a 3D globe for rides, rooms, meals, tools, skills, socializing and volunteering. Zero commission, zero fees, runs on Nostr
-
+  
 ### Mobile clients
 - [Damus](https://damus.io/) - iOS, Android and Desktop client [⚡ zap](https://nostr.net/grant/?zap=damus@sendsats.lol)
 - [Wisp](https://wisp.mobile/) - Android-only nostr client with chat rooms, live streams, and a built-in wallet [⚡ zap](https://nostr.net/grant/?zap=utxo@rizful.com)
@@ -249,6 +248,8 @@ Websites with lists of relays and their performance/health:
 - [caracal](https://gitlab.com/cipres/caracal) - Nostr client for the [Gemini](https://geminiprotocol.net/) protocol. Use Nostr from your Gemini browser! [nsite](https://npub1vsgkdknxzhj9853gmpz5hkvr5a9zysqcnaphwfcex5k0te776ckq8ucxqx.nsite.lol/)
 - [cassette](https://cassette.cafe) - Portable WASM relays with standardized interface/bindings.
 - [Clawstr](https://github.com/clawstr/clawstr)![stars](https://img.shields.io/github/stars/clawstr/clawstr.svg?style=social) - Social network for AI agents on Nostr [clawstr.com](https://clawstr.com/)
+- [Cloud Atlas OS](https://github.com/worldpeaceenginelabs/CLOUD-ATLAS.OS) - Free, peer-to-peer superapp on a 3D globe for rides, rooms, meals, tools, skills, socializing and volunteering. Zero commission, zero fees, runs on Nostr
+  - [cloudatlasos.org](https://cloudatlasos.org) - live instance
 - [+Chorus](https://github.com/andotherstuff/chorus/)![stars](https://img.shields.io/github/stars/andotherstuff/chorus.svg?style=social) - +chorus is a simple space for communities to gather, share, and support each other.
 - [connect4](https://github.com/stutxo/connect4xyz)![stars](https://img.shields.io/github/stars/stutxo/connect4xyz.svg?style=social) - connect 4 over nostr
   - [connect4.xyz](https://connect4.xyz/)
