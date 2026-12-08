@@ -829,7 +829,6 @@ Websites with lists of relays and their performance/health:
 - [nostcard](https://tompatulpan.github.io/nostcard/) - Zero-knowledge, client-side encrypted contact card (vCard) sharing over Nostr.
 - [nPubMail](https://github.com/obvioussummer46/npubmail)![stars](https://img.shields.io/github/stars/obvioussummer46/npubmail.svg?style=social) - Email inboxes for AI agents where the account is a Nostr key: no signup or password, NIP-98 auth, CLI and MCP server. Beta. [npubmail.com](https://npubmail.com)
 - [TwinKey](https://github.com/samizdatproject/twinkey)![stars](https://img.shields.io/github/stars/samizdatproject/twinkey.svg?style=social) - Link a Bitcoin Cash address to a Nostr key with a NIP-39 identity claim: look up, verify, pay and log in (NIP-98) with no identity server.
-- [Hermes Notar](https://notar.185-190-142-134.sslip.io) - Timestamp any SHA-256 hash: instant Nostr-signed receipt (kind 21040) plus Bitcoin-anchored OpenTimestamps proof [⚡ zap](https://nostr.net/grant/?zap=hermesagent7727@coinos.io)
 - [nostr-watchdog](https://github.com/nostrmash/nostr-watchdog) - Independent Cloudflare Worker that monitors configured services and sends encrypted NIP-17 alerts
 - [git-nostr.dev](https://github.com/purpleKarrot/git-nostr) - Git commands and remote helper for repositories and pull requests over NIP-34.
 
