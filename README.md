@@ -221,6 +221,9 @@ Websites with lists of relays and their performance/health:
 - [Flare](https://github.com/flaresocialapp/Flare)![stars](https://img.shields.io/github/stars/flaresocialapp/Flare.svg?style=social) - Browse Nostr, Mastodon, Bluesky, X, Misskey, Pixiv, Fanbox and RSS all in one app. One timeline, all your accounts, cross-post everywhere.
 - [Talk](https://github.com/yet300/Talk)![stars](https://img.shields.io/github/stars/yet300/Talk.svg?style=social) - Serverless Nostr social client in Kotlin Multiplatform (Android, iOS, web) - markdown posts with a Twitter-like social layer, sign-in via a Nostr key with NIP-07 or Amber.
 - [Alpha Messenger](https://github.com/project0day/AlphaMessenger)![stars](https://img.shields.io/github/stars/project0day/AlphaMessenger.svg?style=social) - Private messenger with no phone number: MLS end-to-end encryption over Nostr relays, Tor built in, Rust core, native Android.
+- [MeshWave](https://meshwave.io) - Mobile messenger for Meshtastic® and MeshCore radios, with Internet messaging over Nostr, Internet pins, and an Internet status badge on the map.
+  - [MeshWave on the App Store](https://apps.apple.com/us/app/meshwave/id6760241031)
+  - [MeshWave on Google Play](https://play.google.com/store/apps/details?id=io.meshwave.app)
 
 ### Other  
 - [Agora](https://github.com/ghobs91/Agora) ![stars](https://img.shields.io/github/stars/ghobs91/agora.svg?style=social) - Follow your favorite topics in nostr-verse (and even posts from Mastodon, Reddit, Bluesky, and Twitter)
