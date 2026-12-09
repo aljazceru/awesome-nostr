@@ -1030,6 +1030,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [Bitrovas Zeitstempel](https://primal.net/p/npub149tpuau3pzdzy4r4k8a2tssq3u9a06sunzzt96vuse06p62at6xsrw8hgw) - OpenTimestamps DVM (kind 5822) for SHA-256 hashes or Nostr event ids, 21 sats via Lightning, first stamp free
 - [Bitrovas PSBT-Check](https://primal.net/p/npub1p4puhq53dz7948tujxl0sr9tk99jl5kvwwnd5y3nh3anwn6hkrdqwfff5z) - pre-sign check DVM (kind 5823) for unsigned Bitcoin PSBTs, 21 sats via Lightning
 - [scheduler-dvm](https://github.com/nogringo/scheduler-dvm) - NIP-90 DVM that publishes signed events at a chosen time from its own relay.
+- [OLEG FastAI DVM](https://primal.net/p/npub1fa43jawpy26el7x6kjavxtuqt0gf9gd2pau4wkjgu8a5gzqdr38qfzflwp) - NIP-90 DVM for search, extraction, summarization and translation (kinds 5000/5001/5002/5050/5300), 1-5 sats per job via Lightning
 
 ## NIP-96 File Storage Servers
 - [nostpic](https://nostpic.com)
