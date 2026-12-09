@@ -638,6 +638,7 @@ Websites with lists of relays and their performance/health:
 - [Aeon](https://github.com/aeonfun/aeon)![stars](https://img.shields.io/github/stars/aeonfun/aeon.svg?style=social) - Autonomous AI agent framework that publishes signed notes to Nostr relays as an outbound channel.
 - [Amethyst crawler](https://crawler.amethyst.social/) - Find and broadcast nostr events
 - [anonroom](https://github.com/vinliao/anonroom)![stars](https://img.shields.io/github/stars/vinliao/anonroom.svg?style=social) - anonymous chat room inside nostr
+- [Atlas](https://github.com/zeSchlausKwab/atlas)![stars](https://img.shields.io/github/stars/zeSchlausKwab/atlas.svg?style=social) - Self-hosted, cryptographically verified map stack publishing signed `kind:30065` Merkle root manifests and `kind:30064` shard offers over Nostr, with `npub`-addressed FIPS mesh streaming, static HTTPS delivery, WebGL2 3D rendering, and offline routing.
 - [Bech32 for Nostr](https://nostr.xport.top/bech32-for-nostr/) - bech32 Nostr converter.
 - [Bitrovas Adress-Wächter](https://primal.net/p/npub1kd59haefdhczt7g6wxxt97cyy88r3pyqq9xchrxrkrg8wgk88dsssxppdy) - Bitcoin address monitoring via encrypted Nostr DMs, with lookalike/poisoning alerts, paid via Lightning
 - [blogsync](https://github.com/canostrical/blogsync)![stars](https://img.shields.io/github/stars/canostrical/blogsync.svg?style=social) - Self-host blog articles from long-form notes e.g. via Caddy server.
