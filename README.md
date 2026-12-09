@@ -633,6 +633,7 @@ Websites with lists of relays and their performance/health:
 
 ## Tools
 
+- [OLEG FastAI NIP-90 DVM](https://x402.fored.id) - Live 24/7 Nostr NIP-90 Data Vending Machine across 20 relays (Kinds 5000/5001/5002/5050/5300, 1–5 sats via Lightning BOLT11/Zaps, `npub1fa43jawpy26el7x6kjavxtuqt0gf9gd2pau4wkjgu8a5gzqdr38qfzflwp`).
 - [402-announce](https://github.com/forgesworn/402-announce)![stars](https://img.shields.io/github/stars/forgesworn/402-announce.svg?style=social) - Announce HTTP 402 (L402/x402) paid APIs on Nostr as kind 31402 events, for decentralised service discovery.
 - [402-mcp](https://github.com/forgesworn/402-mcp)![stars](https://img.shields.io/github/stars/forgesworn/402-mcp.svg?style=social) - MCP server that lets AI agents discover, pay for and consume L402 and x402 APIs, using kind 31402 announcements for discovery.
 - [Aeon](https://github.com/aeonfun/aeon)![stars](https://img.shields.io/github/stars/aeonfun/aeon.svg?style=social) - Autonomous AI agent framework that publishes signed notes to Nostr relays as an outbound channel.
