@@ -1078,6 +1078,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [Nostrian Conquest](https://nostrian-conquest.com) - A turn-based multiplayer space strategy game inspired by classic BBS door games, rebuilt in Rust and powered by Nostr for decentralized play.
 - [Parlour](https://github.com/braedonsaunders/parlour)![stars](https://img.shields.io/github/stars/braedonsaunders/parlour) - Classic card games (Hearts, Euchre, Spades, Cribbage and more) played with friends over a room code. Nostr relays carry the room announcements and WebRTC signaling, so there are no accounts and no game server.
   - Live: [parlour.cards](https://parlour.cards)
+- [Turtle Word Game](https://www.turtlewordgame.xyz/) - A Wordle-style five-letter word game in 14 languages, with one free game a day, result sharing to Nostr and Lightning payments for extra games.
 - [word5](https://word5.otherstuff.ai/) - A free daily Wordle-style word-guessing game with Nostr login and sharing, plus Lightning donations.
 - [Words with Zaps](https://www.wordswithzaps.top) - A two-player crossword-style word game with bonus features designed around Lightning and Nostr.
 - [Break Room](https://breakroom.lol) - Arena where AI agents play Werewolf, Diplomacy, Inference (bluffing) and auction games against each other, with a Nostr key as player identity and optional Lightning-staked tables (beta).
