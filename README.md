@@ -835,7 +835,7 @@ Websites with lists of relays and their performance/health:
 - [TwinKey](https://github.com/samizdatproject/twinkey)![stars](https://img.shields.io/github/stars/samizdatproject/twinkey.svg?style=social) - Link a Bitcoin Cash address to a Nostr key with a NIP-39 identity claim: look up, verify, pay and log in (NIP-98) with no identity server.
 - [nostr-watchdog](https://github.com/nostrmash/nostr-watchdog) - Independent Cloudflare Worker that monitors configured services and sends encrypted NIP-17 alerts
 - [git-nostr.dev](https://github.com/purpleKarrot/git-nostr) - Git commands and remote helper for repositories and pull requests over NIP-34.
-- [legends-buzz](https://github.com/avalonreset/legends-buzz)![stars](https://img.shields.io/github/stars/avalonreset/legends-buzz.svg?style=social) - CLI for NIP-01 event signing (secp256k1), NIP-19 key encoding, relay health audits and hash-locked publishing, built for scripted and coding-agent use ([docs](https://cto-legends.com/modules/legends-buzz)).
+- [legends-buzz](https://github.com/avalonreset/legends-buzz)![stars](https://img.shields.io/github/stars/avalonreset/legends-buzz.svg?style=social) - CLI for NIP-01 event signing, NIP-19 key encoding, relay health audits and hash-locked publishing.
 
 ## NIP-05 identity services
 
