@@ -835,6 +835,7 @@ Websites with lists of relays and their performance/health:
 - [TwinKey](https://github.com/samizdatproject/twinkey)![stars](https://img.shields.io/github/stars/samizdatproject/twinkey.svg?style=social) - Link a Bitcoin Cash address to a Nostr key with a NIP-39 identity claim: look up, verify, pay and log in (NIP-98) with no identity server.
 - [nostr-watchdog](https://github.com/nostrmash/nostr-watchdog) - Independent Cloudflare Worker that monitors configured services and sends encrypted NIP-17 alerts
 - [git-nostr.dev](https://github.com/purpleKarrot/git-nostr) - Git commands and remote helper for repositories and pull requests over NIP-34.
+- [Chime Scheduler](https://schedule.getchime.co) - Schedule Nostr notes and threads, signed by your own signer app, from ChatGPT, Claude or any MCP app. $0 a month for 5 channels, where Buffer charges $30; also posts to 14 other networks (only X costs money: 5 cents a post, 75 cents with a link).
 
 ## NIP-05 identity services
 
