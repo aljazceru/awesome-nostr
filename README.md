@@ -1123,6 +1123,7 @@ Outside of nostr itself, you find the community on:
 - [Set up a Lightning node and Nostr client](https://rizful.com/get_on_nostr_today) - Run a full lightning node in the cloud and connect it via NWC to the Yakihonne client
 - [Send a Hello World with Nostr](https://hellonostr.dev/) - “Hello Nostr” begginers guide using HTML, CSS, and JavaScript
 - [Workflow Automation for Nostr](https://rodbishop.npub.pro/post/4f0baffd/) - Using n8n and Nostrobots
+- [How long will a 1 TB disk last for a Nostr relay?](https://njump.me/naddr1qqtxummnw3ez6un9d3shjttyd9ekkttnwpskxegzyz5ywln0zps5ngel92vzujcmnxatfqejuyeu4r3qfvl8sty4f546xqcyqqq823cpwej4k) - Compare relay data growth with free space on the whole filesystem using df and du.
 
 ## Recommended reading/watching
 
