@@ -143,6 +143,7 @@ of the public instances.
 - [Snowflare](https://github.com/SnowCait/snowflare)![stars](https://img.shields.io/github/stars/SnowCait/snowflare.svg?style=social) - A Nostr relay that runs on Cloudflare Workers.
 - [hns-relay](https://github.com/keptlive/hns-relay)![stars](https://img.shields.io/github/stars/keptlive/hns-relay.svg?style=social) - Nostr relay with optional NIP-05 write admission for a domain suffix.
 - [nostrsearch](https://github.com/v0l/nostrsearch)![stars](https://img.shields.io/github/stars/v0l/nostrsearch.svg?style=social) - Full-archive Nostr relay with NIP-50 search over the entire event corpus.
+- [deadhop relay](https://github.com/deadhop/relay)![stars](https://img.shields.io/github/stars/deadhop/relay.svg?style=social) - Nostr relay for one deadhop service: ContextVM requests and NIP-42 AUTH, and refuses the rest.
 
 ### Relay lists 
 Websites with lists of relays and their performance/health:
@@ -491,6 +492,8 @@ Websites with lists of relays and their performance/health:
 - [revive](https://github.com/shrec/LinuxPhone)![stars](https://img.shields.io/github/stars/shrec/LinuxPhone.svg?style=social) - Linux for old Android phones with a Nostr app market: Zapstore (NIP-82) catalog, web-of-trust NIP-22 reviews, and sandboxed installs.
 - [open-invite](https://github.com/jacksondean17/open-invite)![stars](https://img.shields.io/github/stars/jacksondean17/open-invite.svg?style=social) - Party invites stored as encrypted NIP-78 events on public relays, with NIP-40 expiry and no accounts.
 - [einundzwanzig-portal-rust](https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal-rust)![stars](https://img.shields.io/github/stars/HolgerHatGarKeineNode/einundzwanzig-portal-rust.svg?style=social) - Bitcoin meetup and course portal with Nostr login and NIP-52 calendar events for meetup dates.
+- [Nevermore](https://github.com/derekross/nevermore)![stars](https://img.shields.io/github/stars/derekross/nevermore.svg?style=social) - Desktop Nostr client with columns and web of trust.
+- [OpenFumes](https://github.com/ww4/openfumes)![stars](https://img.shields.io/github/stars/ww4/openfumes.svg?style=social) - Map of US gas prices reported by drivers as signed Nostr events.
 
 
 
