@@ -224,6 +224,7 @@ Websites with lists of relays and their performance/health:
 - [Alpha Messenger](https://github.com/project0day/AlphaMessenger)![stars](https://img.shields.io/github/stars/project0day/AlphaMessenger.svg?style=social) - Private messenger with no phone number: MLS end-to-end encryption over Nostr relays, Tor built in, Rust core, native Android.
 - [chatbit](https://github.com/ledokter/chatbit)![stars](https://img.shields.io/github/stars/ledokter/chatbit.svg?style=social) - bitchat-compatible Android messenger: offline Bluetooth mesh, Nostr relays over Tor for location channels and private messages, anti-flood, no account.
   - [Website](https://chatbit.zap-info.com/en/)
+- [Hermes Messenger](https://hermes.x/)![stars](https://img.shields.io/github/stars/smdevcode/hermes-messenger.svg?style=social) - Privacy-first Nostr messenger with NIP-17 encrypted DMs, group chats, P2P video/audio calls, voice notes, and optional phone-attestation discovery. Android, Windows, and web clients; no phone number required to sign up.
 
 ### Other  
 - [Agora](https://github.com/ghobs91/Agora) ![stars](https://img.shields.io/github/stars/ghobs91/agora.svg?style=social) - Follow your favorite topics in nostr-verse (and even posts from Mastodon, Reddit, Bluesky, and Twitter)
