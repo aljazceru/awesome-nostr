@@ -1087,6 +1087,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 ## Games on Nostr
 
 - [Gamestr](https://gamestr.io/) - A decentralized gaming platform built on Nostr, enabling peer-to-peer play without centralized servers.
+- [Iris Games](https://games.iris.to/) - Browser games with peer-to-peer multiplayer and recommendations based on your Nostr social graph.
 - [NostrDice](https://github.com/NostrDice/nostrdice)![stars](https://img.shields.io/github/stars/NostrDice/nostrdice) - NostrDice is a provably fair betting game combining the power of Lightning and Nostr.
 - [Nostrian Conquest](https://nostrian-conquest.com) - A turn-based multiplayer space strategy game inspired by classic BBS door games, rebuilt in Rust and powered by Nostr for decentralized play.
 - [Parlour](https://github.com/braedonsaunders/parlour)![stars](https://img.shields.io/github/stars/braedonsaunders/parlour) - Classic card games (Hearts, Euchre, Spades, Cribbage and more) played with friends over a room code. Nostr relays carry the room announcements and WebRTC signaling, so there are no accounts and no game server.
