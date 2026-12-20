@@ -211,6 +211,10 @@ Websites with lists of relays and their performance/health:
 - [nospeak](https://github.com/psic4t/nospeak)![stars](https://img.shields.io/github/stars/psic4t/nospeak.svg?style=social) - A nospeak is a modern F-Droid Nostr chat client.
 - [Nmail](https://github.com/nogringo/nostr-mail-client)![stars](https://img.shields.io/github/stars/nogringo/nostr-mail-client.svg?style=social) -  Flutter email client for Nostr - send and receive encrypted emails using the Nostr protocol.
 - [NosCall](https://github.com/sanah9/noscall)![stars](https://img.shields.io/github/stars/sanah9/noscall.svg?style=social) -  A secure audio and video calling app built on Nostr protocol. Features end-to-end encrypted calls with cross-platform support.
+- [Nostr Vault](https://github.com/btcforplebs/nostr-vault)![stars](https://img.shields.io/github/stars/btcforplebs/nostr-vault.svg?style=social) - iOS, Mac, Android and web Nostr client
+  - [Nostr Vault website](https://nostrvault.app)
+  - [Nostr Vault on iOS](https://apps.apple.com/us/app/nostr-vault/id6759681282)
+  - [Nostr Vault on Zapstore (Android)](https://zapstore.dev/apps/com.nostrvault.app)
 - [Nymchat](https://github.com/Spl0itable/NYM)![stars](https://img.shields.io/github/stars/Spl0itable/NYM.svg?style=social) -  A like iRC lightweight, yet feature-rich, ephemeral chat client built on Nostr protocol, bridged with Bitchat for anonymous, temporary messaging.
 - [Pika](https://github.com/sledtools/pika)![stars](https://img.shields.io/github/stars/sledtools/pika.svg?style=social) -  End-to-end encrypted messaging for iOS, Android, and Desktop, built on MLS over Nostr.
 - [Wisp](https://wisp.mobile/) - A polished Android nostr client: chronological feeds, public and private chat rooms, live streams with tipping, NIP-17 encrypted DMs, custom feeds, and a built-in Lightning wallet. [⚡ zap](https://nostr.net/grant/?zap=utxo@rizful.com)
