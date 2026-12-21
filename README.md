@@ -848,7 +848,7 @@ Websites with lists of relays and their performance/health:
 - [nostr-watchdog](https://github.com/nostrmash/nostr-watchdog) - Independent Cloudflare Worker that monitors configured services and sends encrypted NIP-17 alerts
 - [git-nostr.dev](https://github.com/purpleKarrot/git-nostr) - Git commands and remote helper for repositories and pull requests over NIP-34.
 - [legends-buzz](https://github.com/avalonreset/legends-buzz)![stars](https://img.shields.io/github/stars/avalonreset/legends-buzz.svg?style=social) - CLI for NIP-01 event signing, NIP-19 key encoding, relay health audits and hash-locked publishing.
-- [Chime Scheduler](https://schedule.getchime.co) - Schedule Nostr notes and threads from ChatGPT, Claude or any MCP app, signed by your own signer app.
+- [Chime Scheduler](https://schedule.getchime.co/?utm_source=gh-aljazceru-awesome-nostr&utm_medium=directory&utm_campaign=scheduler_listings) - Schedule Nostr notes and threads from ChatGPT, Claude or any MCP app, signed by your own signer app.
 - [PulsePost](https://nindzia.com) - Schedule and publish Nostr notes together with other networks from one calendar; hosted MCP server lets your AI assistant draft and schedule posts.
 
 ## NIP-05 identity services
