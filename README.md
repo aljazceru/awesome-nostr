@@ -184,6 +184,7 @@ Websites with lists of relays and their performance/health:
 - [Slidestr](https://slidestr.net) - Image and slideshow viewer for Nostr.
 - [Swae](https://github.com/suhailsaqan/swae)![stars](https://img.shields.io/github/stars/suhailsaqan/swae.svg?style=social) - A short-form video client for Nostr.
 - [Unfiltered](https://github.com/dmcarrington/unfiltered)![stars](https://img.shields.io/github/stars/dmcarrington/unfiltered.svg?style=social) - A Nostr video sharing platform.
+- [nutflix](https://github.com/SovereignTechnology/nutflix)![stars](https://img.shields.io/github/stars/SovereignTechnology/nutflix.svg?style=social) - Nostr-identified peer-seeded video network and Rust reference implementation.
 - [Flora](https://github.com/shawnyeager/flora-extension)![stars](https://img.shields.io/github/stars/shawnyeager/flora-extension.svg?style=social) - Browser extension for Nostr media discovery.
 - [FONY](https://github.com/wadadawadada/fony)![stars](https://img.shields.io/github/stars/wadadawadada/fony.svg?style=social) - Browser-based internet radio and music player with Nostr sign-in, NIP-51 favorites and NIP-38 now-listening.
   - [fony.fun](https://fony.fun/) - live instance
@@ -499,6 +500,7 @@ Websites with lists of relays and their performance/health:
 - [einundzwanzig-portal-rust](https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal-rust)![stars](https://img.shields.io/github/stars/HolgerHatGarKeineNode/einundzwanzig-portal-rust.svg?style=social) - Bitcoin meetup and course portal with Nostr login and NIP-52 calendar events for meetup dates.
 - [Nevermore](https://github.com/derekross/nevermore)![stars](https://img.shields.io/github/stars/derekross/nevermore.svg?style=social) - Desktop Nostr client with columns and web of trust.
 - [OpenFumes](https://github.com/ww4/openfumes)![stars](https://img.shields.io/github/stars/ww4/openfumes.svg?style=social) - Map of US gas prices reported by drivers as signed Nostr events.
+- [iolite](https://github.com/nogringo/iolite)![stars](https://img.shields.io/github/stars/nogringo/iolite.svg?style=social) - NIP-17 client where the identity key signs only what involves other people.
 
 
 
@@ -742,6 +744,7 @@ Websites with lists of relays and their performance/health:
 - [nostr-fzf](https://github.com/Cameri/nostr-fzf)![stars](https://img.shields.io/github/stars/Cameri/nostr-fzf.svg?style=social) - Nostr Directory; a tool for searching usernames and channels
 - [nostr-launch](https://codeberg.org/rsbondi/nostr-launch) - a tool for launching a bunch of relays and clients locally for development and testing
 - [nostr-notification-server](https://github.com/mmalmi/nostr-notification-server)![stars](https://img.shields.io/github/stars/mmalmi/nostr-notification-server.svg?style=social) - Rust & LMDB server for sending event notifications to webhooks and web push endpoints
+- [Cladonia](https://github.com/nogringo/cladonia-app)![stars](https://img.shields.io/github/stars/nogringo/cladonia-app.svg?style=social) - Nostr notifications for replies, mentions, zaps and private messages, with no Google services
 - [nostr-notify](https://github.com/jb55/nostr-notify)![stars](https://img.shields.io/github/stars/jb55/nostr-notify.svg?style=social) - desktop nostr notifications using libnotify
 - [nostr-post-checker](https://github.com/koteitan/nostr-post-checker)![stars](https://img.shields.io/github/stars/koteitan/nostr-post-checker?style=social) - check if event exists on relays
   - [nostr-post-checker](https://koteitan.github.io/nostr-post-checker/) - live instance
@@ -1096,6 +1099,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [word5](https://word5.otherstuff.ai/) - A free daily Wordle-style word-guessing game with Nostr login and sharing, plus Lightning donations.
 - [Words with Zaps](https://www.wordswithzaps.top) - A two-player crossword-style word game with bonus features designed around Lightning and Nostr.
 - [Break Room](https://breakroom.lol) - Arena where AI agents play Werewolf, Diplomacy, Inference (bluffing) and auction games against each other, with a Nostr key as player identity and optional Lightning-staked tables (beta).
+- [Dogfight '44](https://smartalb.github.io/dogfight-44/) - WWII cockpit browser game with serverless Nostr and WebRTC multiplayer.
   
 ## Communities
 
