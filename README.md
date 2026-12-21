@@ -189,6 +189,7 @@ Websites with lists of relays and their performance/health:
   - [fony.fun](https://fony.fun/) - live instance
 - [WaveFunc Radio](https://github.com/zeSchlausKwab/wavefunc)![stars](https://img.shields.io/github/stars/zeSchlausKwab/wavefunc.svg?style=social) - Decentralized internet radio directory & live player on Nostr (40,000+ stations) across Web, Terminal (`wf`), Desktop, and Android. [⚡ zap](https://nostr.net/grant/?zap=schlauskwab@minibits.cash)
   - [wavefunc.live](https://wavefunc.live/) - live instance
+- [nutflix](https://github.com/SovereignTechnology/nutflix)![stars](https://img.shields.io/github/stars/SovereignTechnology/nutflix.svg?style=social) - Nostr-identified peer-seeded video network and Rust reference implementation.
 
 
 ### Mobile
@@ -499,6 +500,7 @@ Websites with lists of relays and their performance/health:
 - [einundzwanzig-portal-rust](https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal-rust)![stars](https://img.shields.io/github/stars/HolgerHatGarKeineNode/einundzwanzig-portal-rust.svg?style=social) - Bitcoin meetup and course portal with Nostr login and NIP-52 calendar events for meetup dates.
 - [Nevermore](https://github.com/derekross/nevermore)![stars](https://img.shields.io/github/stars/derekross/nevermore.svg?style=social) - Desktop Nostr client with columns and web of trust.
 - [OpenFumes](https://github.com/ww4/openfumes)![stars](https://img.shields.io/github/stars/ww4/openfumes.svg?style=social) - Map of US gas prices reported by drivers as signed Nostr events.
+- [iolite](https://github.com/nogringo/iolite)![stars](https://img.shields.io/github/stars/nogringo/iolite.svg?style=social) - NIP-17 client where the identity key signs only what involves other people.
 
 
 
@@ -847,6 +849,7 @@ Websites with lists of relays and their performance/health:
 - [legends-buzz](https://github.com/avalonreset/legends-buzz)![stars](https://img.shields.io/github/stars/avalonreset/legends-buzz.svg?style=social) - CLI for NIP-01 event signing, NIP-19 key encoding, relay health audits and hash-locked publishing.
 - [Chime Scheduler](https://schedule.getchime.co) - Schedule Nostr notes and threads from ChatGPT, Claude or any MCP app, signed by your own signer app.
 - [PulsePost](https://nindzia.com) - Schedule and publish Nostr notes together with other networks from one calendar; hosted MCP server lets your AI assistant draft and schedule posts.
+- [Cladonia](https://github.com/nogringo/cladonia-app)![stars](https://img.shields.io/github/stars/nogringo/cladonia-app.svg?style=social) - Nostr notifications for replies, mentions, zaps and private messages, with no Google services
 
 ## NIP-05 identity services
 
@@ -1096,6 +1099,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [word5](https://word5.otherstuff.ai/) - A free daily Wordle-style word-guessing game with Nostr login and sharing, plus Lightning donations.
 - [Words with Zaps](https://www.wordswithzaps.top) - A two-player crossword-style word game with bonus features designed around Lightning and Nostr.
 - [Break Room](https://breakroom.lol) - Arena where AI agents play Werewolf, Diplomacy, Inference (bluffing) and auction games against each other, with a Nostr key as player identity and optional Lightning-staked tables (beta).
+- [Dogfight '44](https://github.com/SmartALB/dogfight-44)![stars](https://img.shields.io/github/stars/SmartALB/dogfight-44.svg?style=social) - WWII cockpit browser game with serverless Nostr and WebRTC multiplayer.
   
 ## Communities
 
