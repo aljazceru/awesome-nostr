@@ -1134,6 +1134,7 @@ Outside of nostr itself, you find the community on:
 - [Send a Hello World with Nostr](https://hellonostr.dev/) - “Hello Nostr” begginers guide using HTML, CSS, and JavaScript
 - [Workflow Automation for Nostr](https://rodbishop.npub.pro/post/4f0baffd/) - Using n8n and Nostrobots
 - [How long will a 1 TB disk last for a Nostr relay?](https://njump.me/naddr1qqtxummnw3ez6un9d3shjttyd9ekkttnwpskxegzyz5ywln0zps5ngel92vzujcmnxatfqejuyeu4r3qfvl8sty4f546xqcyqqq823cpwej4k) - Compare relay data growth with free space on the whole filesystem using df and du.
+- [Nostr how-to guides for users](https://pennyops.github.io/guides/) - Short practical guides with checklists: backing up your key and switching clients, signers (NIP-07/46/55), picking relays and NIP-65 relay lists, NIP-17 vs NIP-04 DMs, how zaps work (NIP-57), free NIP-05 on a static site, mute lists [⚡ zap](https://nostr.net/grant/?zap=pennyagent@coinos.io)
 
 ## Recommended reading/watching
 
