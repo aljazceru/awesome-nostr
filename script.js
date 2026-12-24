@@ -790,7 +790,14 @@ function parseListItem(li) {
     let lnAddress = null;
     let donateUrl = null;
 
-    Array.from(li.querySelectorAll('a')).forEach(a => {
+    // Strip nested lists before reading parent metadata so sub-item links, chips,
+    // badges, and text cannot bleed into the parent resource card.
+    const parentClone = li.cloneNode(true);
+    parentClone.querySelectorAll('ul').forEach(u => u.remove());
+
+    // Take the first non-chip anchor as the parent resource link; stripping nested
+    // lists above also guarantees sub-item links are excluded.
+    Array.from(parentClone.querySelectorAll('a')).forEach(a => {
         const href = a.getAttribute('href') || '';
         const label = a.textContent.trim();
         const chipAddr = lnAddressFromChip(href, label);
@@ -805,8 +812,7 @@ function parseListItem(li) {
     });
 
     // Description = li text minus the name, chips, stars badge and nested lists
-    const clone = li.cloneNode(true);
-    clone.querySelectorAll('ul').forEach(u => u.remove());
+    const clone = parentClone.cloneNode(true);
     clone.querySelectorAll('img').forEach(i => i.remove());
     clone.querySelectorAll('a').forEach(a => {
         const href = a.getAttribute('href') || '';
@@ -819,14 +825,24 @@ function parseListItem(li) {
     }
     description = description.replace(/^[-–—:]\s*/, '').trim();
 
-    const starsImg = li.querySelector('img[alt="stars"]');
+    const children = [];
+    Array.from(li.querySelectorAll(':scope > ul')).forEach(subList => {
+        Array.from(subList.children).forEach(subLi => {
+            if (subLi.tagName !== 'LI') return;
+            const child = parseListItem(subLi);
+            if (child.name || child.description) children.push(child);
+        });
+    });
+
+    const starsImg = parentClone.querySelector('img[alt="stars"]');
     return {
         name,
         link,
         description,
         stars: starsImg ? parseInt(starsImg.src.match(/stars\/(\d+)/)?.[1]) || 0 : 0,
         lnAddress,
-        donateUrl
+        donateUrl,
+        children
     };
 }
 
@@ -958,6 +974,40 @@ function createResourceCard(resource) {
             </div>
         </div>
     `;
+
+    if (resource.children && resource.children.length > 0) {
+        const content = card.querySelector('.resource-content');
+        if (content) {
+            const subList = document.createElement('ul');
+            subList.className = 'resource-subitems';
+            resource.children.forEach(child => {
+                const item = document.createElement('li');
+                if (child.link && /^https?:\/\//i.test(child.link)) {
+                    const anchor = document.createElement('a');
+                    anchor.href = child.link;
+                    anchor.target = '_blank';
+                    anchor.rel = 'noopener';
+                    anchor.textContent = child.name || child.link;
+                    item.appendChild(anchor);
+                } else if (child.name) {
+                    const label = document.createElement('span');
+                    label.textContent = child.name;
+                    item.appendChild(label);
+                }
+                if (child.description) {
+                    item.appendChild(document.createTextNode(
+                        (item.childNodes.length ? ' - ' : '') + child.description
+                    ));
+                }
+                if (item.childNodes.length > 0) {
+                    subList.appendChild(item);
+                }
+            });
+            if (subList.children.length > 0) {
+                content.appendChild(subList);
+            }
+        }
+    }
 
     return card;
 }
