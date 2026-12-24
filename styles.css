@@ -509,6 +509,31 @@ body {
     text-decoration: underline;
 }
 
+.resource-subitems {
+    margin: 8px 0 0 0;
+    padding: 0 0 0 16px;
+    list-style: disc;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.resource-subitems li {
+    margin: 2px 0;
+    overflow-wrap: anywhere;
+}
+
+.resource-subitems a {
+    color: var(--link-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.resource-subitems a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
 .resource-stars {
     color: var(--star-color);
     font-size: 0.78rem;
