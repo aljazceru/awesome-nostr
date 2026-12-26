@@ -323,7 +323,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Show section if page fragment exists
             if (location.hash) {
-                document.querySelector(`a[href='${location.hash}']`).click();
+                const links = document.querySelectorAll('.nav-links a');
+                const link = Array.from(links).find(a => a.getAttribute('href') === location.hash);
+                if (link) link.click();
             }
         })
         .catch(error => {
