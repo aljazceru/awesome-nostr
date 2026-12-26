@@ -955,6 +955,8 @@ Allow you to sign Nostr events on web-apps without having to give them your keys
 - [Bunker46](https://github.com/dsbaars/bunker46-extension)![stars](https://img.shields.io/github/stars/dsbaars/bunker46-extension.svg?style=social) - NIP-07 remote signer via NIP-46
   - [Chromium extension](https://chromewebstore.google.com/detail/bunker46/hffbfaedhainmpaodhdgepnmmkmpahaa)
   - [Firefox extension](https://addons.mozilla.org/nl/firefox/addon/bunker46/)
+- [Coaster](https://sidecar.top/coaster)![stars](https://img.shields.io/github/stars/dmnyc/coaster.svg?style=social) - A simple multi-account NIP-07 signer with a Lightning wallet (NWC) for each account, in your browser's side panel. From the creator of Sidecar. Chrome and Firefox.
+  - [GitHub](https://github.com/dmnyc/coaster) - source code and downloads
 - [Deepmarks](https://deepmarks.org/extension)![stars](https://img.shields.io/github/stars/ostermayer/deepmarks-public.svg?style=social) - Nostr-native bookmarking browser extension with NIP-07 signing for Chrome, Firefox, and Safari.
 - [fapico2-nostr-extension](https://github.com/eddieoz/fapico2-nostr-extension)![stars](https://img.shields.io/github/stars/eddieoz/fapico2-nostr-extension.svg?style=social) - NIP-07 extension that signs on a fapico2 board over WebHID.
 - [horse](https://github.com/fiatjaf/horse) - hardware remote nostr event signer with webserial
