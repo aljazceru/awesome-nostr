@@ -73,17 +73,14 @@ of the public instances.
 - [Fenrir-s](https://github.com/rushmi0/Fenrir-s)![stars](https://img.shields.io/github/stars/rushmi0/Fenrir-s.svg?style=social) - a Nostr Relay written in Kotlin with PostgreSQL backend and GraalVM support. [⚡ zap](https://nostr.net/grant/?zap=parkinghot99@walletofsatoshi.com)
 - [gnost-relay](https://github.com/barkyq/gnost-relay) ![stars](https://img.shields.io/github/stars/barkyq/gnost-relay.svg?style=social) - nostr relay written in go backed by PostgreSQL database.
 - [grain](https://github.com/0ceanslim/grain)![stars](https://img.shields.io/github/stars/0ceanslim/grain.svg?style=social) - A highly configurable, multipurpose relay written in Go, Storing Events in a MongoDB.
-- [HAVEN](https://github.com/bitvora/haven)![stars](https://img.shields.io/github/stars/bitvora/haven.svg?style=social) - Four relays in one + Blossom Media Server for a modern, sovereign and personal Nostr experience.
 - [khatru](https://github.com/fiatjaf/khatru)![stars](https://img.shields.io/github/stars/fiatjaf/khatru.svg?style=social) . a framework for making custom Nostr relays
 - [knostr](https://github.com/lpicanco/knostr)![stars](https://img.shields.io/github/stars/lpicanco/knostr.svg?style=social) - a nostr relay implemented in Kotlin with support for Postgres and metrics(micrometer).
 - [me.untethr.nostr-relay](https://github.com/atdixon/me.untethr.nostr-relay)![stars](https://img.shields.io/github/stars/atdixon/me.untethr.nostr-relay.svg?style=social) - a relay written in Clojure.
 - [Minds Nostr Relay](https://gitlab.com/minds/infrastructure/nostr-relay) - a relay for [Minds](https://www.minds.com), an open-source social network
   - [Minds Engine - Nostr](https://gitlab.com/minds/engine/-/tree/master/Core/Nostr) - relevant Minds API code for reading/writing Minds posts using Nostr
 - [monstr](https://github.com/monty888/monstr)- python code for working with nostr
-- [multiplextr](https://github.com/coracle-social/multiplextr) ![stars](https://img.shields.io/github/stars/coracle-social/multiplextr.svg?style=social) - A custom relay designed to save bandwidth for clients with multiplexer support.
 - [n0str](https://github.com/tani/n0str)![stars](https://img.shields.io/github/stars/tani/n0str.svg?style=social) - Nostr relay designed for maximum simplicity without sacrificing power
 - [Nerostr](https://codeberg.org/pluja/nerostr) - A Nostr expensive relay paid with Monero and written in Go.
-- [Nex](https://github.com/aaronrussell/nex) ![stars](https://img.shields.io/github/stars/aaronrussell/nex.svg?style=social) - A powerful and scalable Nostr relay written in Elixir with Postgres DB.
 - [NIP-29 Group Chat Relay](https://github.com/max21dev/groups-relay)![stars](https://img.shields.io/github/stars/max21dev/groups-relay.svg?style=social) - NIP-29 Group Chat Relay based on fiatjaf's [Relay29](https://github.com/fiatjaf/relay29) and [Khatru](https://github.com/fiatjaf/khatru).
   - Live instance: [wss://relay.groups.nip29.com](https://relay.groups.nip29.com)
 - [NNostr](https://github.com/Kukks/NNostr)![stars](https://img.shields.io/github/stars/Kukks/NNostr.svg?style=social) - a C# relay.
@@ -109,7 +106,6 @@ of the public instances.
 - [Relayer Basic](https://github.com/fiatjaf/relayer/tree/master/examples/basic) - a simple relay based on _relayer_ backed by Postgres
 - [rely](https://github.com/pippellia-btc/rely) ![stars](https://img.shields.io/github/stars/pippellia-btc/rely.svg?style=social) - A golang framework for building super custom nostr relays you can rely on.
 - [rnostr](https://github.com/rnostr/rnostr)![stars](https://img.shields.io/github/stars/rnostr/rnostr.svg?style=social) - A high-performance and scalable nostr relay written in Rust.
-- [Servus](https://github.com/ibz/servus)![stars](https://img.shields.io/github/stars/ibz/servus.svg?style=social) - A self-contained, single executable, CMS/blogging engine reminiscent of Jekyll which also acts as a personal Nostr relay for your blog posts. Written in Rust.
 - [Shugur](https://github.com/Shugur-Network/relay)![stars](https://img.shields.io/github/stars/Shugur-Network/relay.svg?style=social) - High performance relay written in Go, uses CockroachDB.
 - [søstr](https://github.com/metasikander/s0str)![stars](https://img.shields.io/github/stars/metasikander/s0str.svg?style=social) - a private Nostr relay written in rust, saves all notes from one pubkey and publish them to anyone that requests them
 - [strfry](https://github.com/hoytech/strfry)![stars](https://img.shields.io/github/stars/hoytech/strfry.svg?style=social) - C++ implementation backed by LMDB with efficient syncing of events using Merkle trees
@@ -119,8 +115,6 @@ of the public instances.
 - [tandem](https://github.com/TheRebelOfBabylon/tandem)![stars](https://img.shields.io/github/stars/TheRebelOfBabylon/tandem.svg?style=social)  - WIP: community focused relay written in Go
 - [Transpher](https://github.com/nostriphant/transpher)![stars](https://img.shields.io/github/stars/nostriphant/transpher.svg?style=social) - experimental PHP implementation with file or sqlite storage, configurable limits
 - [zapstore/server](https://github.com/zapstore/server)![stars](https://img.shields.io/github/stars/zapstore/server.svg?style=social) - A Nostr relay and Blossom server for the Zapstore ecosystem.
-- [zooid](https://github.com/coracle-social/zooid)![stars](https://img.shields.io/github/stars/coracle-social/zooid.svg?style=social) - A multi-tenant Nostr relay designed for communities.
-- [WoT relay](https://github.com/bitvora/wot-relay.git)![stars](https://img.shields.io/github/stars/bitvora/wot-relay.svg?style=social) - relay for every note in your web of trust
 - [wisp](https://github.com/privkeyio/wisp)![stars](https://img.shields.io/github/stars/privkeyio/wisp.svg?style=social) - A lightweight Nostr relay implementation focused on simplicity and performance
 - [groups_relay](https://github.com/verse-pbc/groups_relay) - A Nostr NIP-29 Group Chat Relay implementation
 - [bloom](https://github.com/nostrnative/bloom) - Bloom is a high-performance hybrid server for the Nostr ecosystem.   It functions as both a Blossom Protocol implementation for media storage   and a Nostr Relay for event distribution
@@ -173,8 +167,6 @@ Websites with lists of relays and their performance/health:
 - [Corny Chat](https://github.com/vicariousdrama/cornychat)![stars](https://img.shields.io/github/stars/vicariousdrama/cornychat.svg?style=social) -  Corny Chat is an open source audio space built on Jam that integrates Nostr and Lightning.
   - [cornychat.com](https://cornychat.com/)
 - [Divine](https://github.com/divinevideo/divine-mobile)![stars](https://img.shields.io/github/stars/divinevideo/divine-mobile.svg?style=social) -  Divine is a decentralized, short-form video sharing global discovery platform built on the Nostr protocol.
-- [HiveTalk](https://github.com/hivetalk/hivetalksfu)![stars](https://img.shields.io/github/stars/hivetalk/hivetalksfu.svg?style=social) - Hivetalk is an open source real-time Video and screensharing platform built on mirotalk that integrates Nostr and Lightning. [⚡ zap](https://nostr.net/grant/?zap=bitkarrot@primal.net)
-  - [hivetalk.org](https://HiveTalk.org/) -  live instance
 - [Nostr Nests](https://github.com/nostrnests/nests/)![stars](https://img.shields.io/github/stars/nostrnests/nests.svg?style=social) - Nostr Nests is an audio space for chatting, brainstorming, debating, jamming, micro-conferences and more. [NostrNests.com](https://nostrnests.com/)
 - [nostrube](https://github.com/flox1an/nostube)![stars](https://img.shields.io/github/stars/flox1an/nostube.svg?style=social) - Nostr based video sharing platform
   - [Nostube](https://nostu.be/) - Nostr based video platform live instance
@@ -185,7 +177,6 @@ Websites with lists of relays and their performance/health:
 - [Swae](https://github.com/suhailsaqan/swae)![stars](https://img.shields.io/github/stars/suhailsaqan/swae.svg?style=social) - A short-form video client for Nostr.
 - [Unfiltered](https://github.com/dmcarrington/unfiltered)![stars](https://img.shields.io/github/stars/dmcarrington/unfiltered.svg?style=social) - A Nostr video sharing platform.
 - [nutflix](https://github.com/SovereignTechnology/nutflix)![stars](https://img.shields.io/github/stars/SovereignTechnology/nutflix.svg?style=social) - Nostr-identified peer-seeded video network and Rust reference implementation.
-- [Flora](https://github.com/shawnyeager/flora-extension)![stars](https://img.shields.io/github/stars/shawnyeager/flora-extension.svg?style=social) - Browser extension for Nostr media discovery.
 - [FONY](https://github.com/wadadawadada/fony)![stars](https://img.shields.io/github/stars/wadadawadada/fony.svg?style=social) - Browser-based internet radio and music player with Nostr sign-in, NIP-51 favorites and NIP-38 now-listening.
   - [fony.fun](https://fony.fun/) - live instance
 - [WaveFunc Radio](https://github.com/zeSchlausKwab/wavefunc)![stars](https://img.shields.io/github/stars/zeSchlausKwab/wavefunc.svg?style=social) - Decentralized internet radio directory & live player on Nostr (40,000+ stations) across Web, Terminal (`wf`), Desktop, and Android. [⚡ zap](https://nostr.net/grant/?zap=schlauskwab@minibits.cash)
@@ -237,7 +228,6 @@ Websites with lists of relays and their performance/health:
 - [algia](https://github.com/mattn/algia)![stars](https://img.shields.io/github/stars/mattn/algia.svg?style=social) - A cli application for nostr.
 - [alphaama](https://github.com/eskema/alphaama)![stars](https://img.shields.io/github/stars/eskema/alphaama.svg?style=social) - alphaama is just a nostr fucking client
 - [Amethyst](https://github.com/vitorpamplona/amethyst)![stars](https://img.shields.io/github/stars/vitorpamplona/amethyst.svg?style=social) - An Android client for nostr written in Kotlin
-- [Anonostr](https://github.com/Spl0itable/Anonostr)![stars](https://img.shields.io/github/stars/Spl0itable/anonostr.svg?style=social) - Anonostr allows users to send anonymous notes to the Nostr network without revealing their identity. For each note submission, the app generates a new key pair, sends the note through select relays, and then securely burns the key pair. It supports tagging, threading, quoting, and replying to existing notes. 
 - [AnyChat](https://anychat.site) - Anonymous 18+ stranger chat and interest matching over Nostr, with NIP-17 encrypted DMs and voice/video calls, no account needed.
 - [Asknostr.site](https://asknostr.site) - A Quora/StackOverflow Q&A site using the nostr network and #asknostr content
 - [astraea](https://github.com/mouse484/astraea)![stars](https://img.shields.io/github/stars/mouse484/astraea.svg?style=social) - A nostr client
@@ -260,7 +250,6 @@ Websites with lists of relays and their performance/health:
 - [+Chorus](https://github.com/andotherstuff/chorus/)![stars](https://img.shields.io/github/stars/andotherstuff/chorus.svg?style=social) - +chorus is a simple space for communities to gather, share, and support each other.
 - [connect4](https://github.com/stutxo/connect4xyz)![stars](https://img.shields.io/github/stars/stutxo/connect4xyz.svg?style=social) - connect 4 over nostr
   - [connect4.xyz](https://connect4.xyz/)
-- [Coracle Chat](https://github.com/coracle-social/legacy-chat)![stars](https://img.shields.io/github/stars/coracle-social/legacy-chat.svg?style=social) - A standalone port of Coracle's old chat functionality
 - [Coracle DMs](https://github.com/coracle-social/legacy-dms)![stars](https://img.shields.io/github/stars/coracle-social/legacy-dms.svg?style=social) - A standalone port of Coracle's old DM functionality
 - [Coracle](https://github.com/coracle-social/coracle)![stars](https://img.shields.io/github/stars/coracle-social/coracle.svg?style=social) - A nostr web client
 - [danmakustr](https://github.com/CodyTseng/danmakustr)![stars](https://img.shields.io/github/stars/codytseng/danmakustr.svg?style=social) - a chrome extension allowing users to send special comments (弹幕, danmaku) on YouTube and display them above the video.
@@ -287,7 +276,6 @@ Websites with lists of relays and their performance/health:
 - [futr](https://github.com/prolic/futr)![stars](https://img.shields.io/github/stars/prolic/futr.svg?style=social) - nostr client desktop app written in Haskell
 - [getwired.app](https://github.com/smolgrrr/Wired)![stars](https://img.shields.io/github/stars/smolgrrr/Wired.svg?style=social) Anonymous-first client with PoW notes
 - [gitplaza](https://codeberg.org/dluvian/gitplaza) - git stuff client for Desktop
-- [gitstr](https://github.com/fiatjaf/gitstr)![stars](https://img.shields.io/github/stars/fiatjaf/gitstr.svg?style=social) - Send and receive git patches over Nostr, using [NIP-34](https://github.com/nostr-protocol/nips/blob/master/34.md).
 - [gittr](https://github.com/arbadacarbaYK/gittr)![stars](https://img.shields.io/github/stars/arbadacarbaYK/gittr.svg?style=social) - Decentralized Git platform with native zaps, bounties, SSH keys, and decentralized storage. Uses [NIP-34](https://github.com/nostr-protocol/nips/blob/master/34.md) for repositories, PRs, and issues.
   - [gittr.space](https://gittr.space) - live instance
 - [Gitworkshop](https://github.com/DanConwayDev/gitworkshop)![stars](https://img.shields.io/github/stars/DanConwayDev/gitworkshop.svg?style=social) - Git is a Nostr and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
@@ -302,7 +290,7 @@ Websites with lists of relays and their performance/health:
   - [Flatpak](https://flathub.org/en/apps/com.besoeasy.gupt) - Linux desktop app
 - [Hook Cafe](https://github.com/kuba-04/hook.cafe)![stars](https://img.shields.io/github/stars/kuba-04/hook.cafe.svg?style=social) - A social app helping people to meet in real life
 - [Holoboard.space](https://holoboard.space)![stars](https://github.com/ptrio42/holoboard.space) - A Nostr bulletin board where notes are ranked with sats
-- [iris](https://github.com/irislib/iris-messenger)![stars](https://img.shields.io/github/stars/irislib/iris-messenger.svg?style=social) - A nostr web client
+- [iris](https://github.com/irislib/iris-client)![stars](https://img.shields.io/github/stars/irislib/iris-client.svg?style=social) - A nostr web client
   - [iris.to](https://iris.to) - live instance
   - [Android app](https://play.google.com/store/apps/details?id=to.iris.twa)
 - [Iris Chat](https://github.com/irislib/iris-chat)![stars](https://img.shields.io/github/stars/irislib/iris-chat.svg?style=social) - Decentralized end-to-end encrypted messenger using the double-ratchet protocol, with no email or phone registration
@@ -316,7 +304,6 @@ Websites with lists of relays and their performance/health:
   - [lava89.lkjsxc.com](https://lava89.lkjsxc.com) - live instance
 - [Lightning.Pub](https://github.com/shocknet/Lightning.Pub)![stars](https://img.shields.io/github/stars/shocknet/Lightning.Pub.svg?style=social) - A nostr daemon for Lightning nodes
 - [Listr](https://listr.lol/) - Curate, organize and discover everything Nostr has to offer. Listr is the best way to create, manage, and browse Nostr lists.
-- [Locus](https://github.com/Myzel394/locus)![stars](https://img.shields.io/github/stars/Myzel394/locus.svg?style=social) - Share your location end-to-end encrypted on decentralized servers using Nostr.
 - [loquaz](https://github.com/emeceve/loquaz)![stars](https://img.shields.io/github/stars/emeceve/loquaz.svg?style=social) - a desktop app written in Rust for direct encrypted chat
 - [Lumilumi](http://lumilumi.app/)![stars](https://img.shields.io/github/stars/tsukemonogit/lumilumi.svg?style=social) - A nostr web client. Lightweight modes are available, such as not displaying icon images, not loading images automatically, etc.
 - [LUMINA](https://github.com/lumina-rocks/lumina)![stars](https://img.shields.io/github/stars/lumina-rocks/lumina.svg?style=social) - Nostr (Web) client for images (Picture-first feed).
@@ -327,7 +314,6 @@ Websites with lists of relays and their performance/health:
 - [Memestr](https://github.com/AaruBama/memestr)![stars](https://img.shields.io/github/stars/AaruBama/memestr.svg?style=social) - nostr hub for memes.
 - [MeShell](https://github.com/BEEBSDONE/MeShell_Nodejs)![stars](https://img.shields.io/github/stars/BEEBSDONE/MeShell_Nodejs.svg?style=social) - Web, iOS, and Android blog type client destined to publish articles and researches for independent journalists.
   - [MeShell.io](https://meshell.io) - Landing page for more information
-- [Meetstr](https://github.com/gillohner/meetstr)![stars](https://img.shields.io/github/stars/gillohner/meetstr.svg?style=social) - Meetstr is a nostr client for discovering, viewing, and managing NIP-52 based calendars for Meetups and community events.
 - [Minds](https://www.minds.com/) - open source social network. Supports reading and creating posts using the nostr protocol
 - [more-speech](https://github.com/unclebob/more-speech)![stars](https://img.shields.io/github/stars/unclebob/more-speech.svg?style=social) - desktop client for nostr written in Clojure
 - [moStard](https://mostard.org) - Nostr web client with Monero tips.
@@ -340,9 +326,7 @@ Websites with lists of relays and their performance/health:
 - [Nos](https://github.com/planetary-social/nos) ![stars](https://img.shields.io/github/stars/planetary-social/nos.svg?style=social) - A UX-focused iOS / MacOS native app focused on a polished new user experience. [planetary.social](https://planetary.social) [⚡ zap](https://nostr.net/grant/?zap=strongsnail1@primal.net)
 - [nos.social](https://nos.social)
 - [nosbin](https://nosbin.com/)![stars](https://img.shields.io/github/stars/jacany/nosbin.svg?style=social) - pastebin over nostr
-- [noscl](https://github.com/fiatjaf/noscl)![stars](https://img.shields.io/github/stars/fiatjaf/noscl.svg?style=social) - a basic command-line client written in Go
 - [nospeak](https://github.com/psic4t/nospeak)![stars](https://img.shields.io/github/stars/psic4t/nospeak.svg?style=social) - A NIP-17 compliant chat client for secure, private messaging over Nostr
-- [Nosky](https://github.com/KotlinGeekDev/Nosky)![stars](https://img.shields.io/github/stars/KotlinGeekDev/Nosky.svg?style=social) - A native Android client for Nostr. Still in development
 - [nostr console](https://github.com/vishalxl/nostr_console)![stars](https://img.shields.io/github/stars/vishalxl/nostr_console.svg?style=social) - a nostr command line client written in Dart. Binaries available for Windows, Linux, and macOS
 - [Nostr Read Only Client](https://github.com/delirehberi/nostr-ro-client/)![stars](https://img.shields.io/github/stars/delirehberi/nostr-ro-client.svg?style=social) - simple cloudflare worker to serve a single user's nostr content (kind:1) as web page preview: nostr.emre.xyz
 - [NostrBin](https://github.com/gabrielmoura/NostrBin)![stars](https://img.shields.io/github/stars/gabrielmoura/NostrBin.svg?style=social) - Publish and share code snippets as signed Nostr events.
@@ -372,7 +356,6 @@ Websites with lists of relays and their performance/health:
 - [Nostrmo](https://github.com/haorendashu/nostrmo)![stars](https://img.shields.io/github/stars/haorendashu/nostrmo.svg?style=social) - A flutter nostr client for Android, IOS, MacOS, Windows, Web and Linux.
 - [nostromat](https://github.com/ekimber/nostromat)![stars](https://img.shields.io/github/stars/ekimber/nostromat.svg?style=social) - A Twitter-style Nostr web client, written in Clojurescript/React
 - [Nostrord](https://github.com/nostrord/nostrord)![stars](https://img.shields.io/github/stars/nostrord/nostrord.svg?style=social) - A cross-platform NIP-29 group chat client built with Kotlin Multiplatform & Compose Multiplatform.
-- [Nostros](https://github.com/KoalaSat/nostros)![stars](https://img.shields.io/github/stars/KoalaSat/nostros.svg?style=social) - A nostr mobile client for Android
 - [Nostrtium](https://github.com/pjv/nostrtium)![stars](https://img.shields.io/github/stars/pjv/nostrtium.svg?style=social) - Post to Nostr directly from within WordPress
 - [NostrPC](https://github.com/Mnpezz/NostrPC)![stars](https://img.shields.io/github/stars/Mnpezz/NostrPC.svg?style=social) - NostrPC reimagines Nostr not as another social media feed, but as a sovereign desktop OS in the browser [⚡ zap](https://nostr.net/grant/?zap=mnpezz@coinos.io)
 - [noStrudel](https://github.com/hzrd149/nostrudel)![stars](https://img.shields.io/github/stars/hzrd149/nostrudel.svg?style=social) - hzrd149's personal nostr client. [⚡ zap](https://nostr.net/grant/?zap=nostrudel@npub.cash)
@@ -403,7 +386,6 @@ Websites with lists of relays and their performance/health:
 - [Pokey](https://github.com/KoalaSat/Pokey)![stars](https://img.shields.io/github/stars/KoalaSat/Pokey.svg?style=social) -  Nostr "Pull Notifications" on Android 
 - [Pollerama](https://pollerama.fun/) - A polls implementation on nostr, with features like Proof of Work Filtering, Followset filtering, and more.
   - [Github Repo](https://github.com/abhay-raizada/nostr-polls)![stars](https://img.shields.io/github/stars/abhay-raizada/nostr-polls)
-- [Pollstr](https://github.com/mroxso/pollstr)![stars](https://img.shields.io/github/stars/mroxso/pollstr?style=social) - A nostr web client with a focus on polls.
 - [Postr For Nostr](https://github.com/joel-st/postr-for-nostr)![stars](https://img.shields.io/github/stars/joel-st/postr-for-nostr.svg?style=social) - Post to Nostr directly from within WordPress using NIP-07
 - [Pretty Good Apps](https://github.com/wds4/pretty-good)![stars](https://img.shields.io/github/stars/wds4/pretty-good?style=social) - A desktop Nostr client for Linux, macOS, and windows with a focus on decentralized reputation and web of trust. First application: crowdsourced decentralized list curation.
 - [Primal](https://primal.net) - Lightning-fast web client for Nostr. Features extensive analytics, vanity profiles, and more.
@@ -439,10 +421,9 @@ Websites with lists of relays and their performance/health:
   - [vectorapp.io](https://vectorapp.io)
 - [Vega](https://github.com/hoornet/vega)![stars](https://img.shields.io/github/stars/hoornet/vega.svg?style=social) - A client for Linux, Windows and macOS (Tauri + React), with long-form writing and reading (NIP-23), V4V podcast streaming, WoT filtering and an optional built-in relay. [⚡ zap](https://nostr.net/grant/?zap=jure@getalby.com)
   - [veganostr.com](https://veganostr.com/)
-- [Votestr](https://github.com/vilm3r/votestr)![stars](https://img.shields.io/github/stars/vilm3r/votestr.svg?style=social) - Poll web app with nostr authentication and blind signature unlinkability
 - [Voyage](https://github.com/dluvian/voyage)![stars](https://img.shields.io/github/stars/dluvian/voyage.svg?style=social) - Lightweight Android client with a Reddit-like UI
 - [Wherostr](https://github.com/mapboss/wherostr_social)![stars](https://img.shields.io/github/stars/mapboss/wherostr_social.svg?style=social) - A decentralized geo-social for iOS & Android.
-- [White Noise](https://github.com/marmot-protocol/whitenoise)![stars](https://img.shields.io/github/stars/marmot-protocol/whitenoise.svg?style=social) - Secure group messenger using the Marmot Protocol (MLS + Nostr) with forward secrecy. Available for Android, iOS, macOS, Linux, and as a [TUI](https://github.com/marmot-protocol/wn-tui).
+- [White Noise](https://whitenoise.chat/) - Secure group messenger using the Marmot Protocol (MLS + Nostr) with forward secrecy. Native apps for [iOS](https://github.com/marmot-protocol/whitenoise-ios), [Android](https://github.com/marmot-protocol/whitenoise-android), [macOS](https://github.com/marmot-protocol/whitenoise-mac), [Linux](https://github.com/marmot-protocol/whitenoise-linux), and [TUI](https://github.com/marmot-protocol/wn-tui).
   - [whitenoise.chat](https://whitenoise.chat)
 - [wikistr](https://github.com/fiatjaf/wikistr)![stars](https://img.shields.io/github/stars/fiatjaf/wikistr.svg?style=social) - A "wikipedia" client for nostr
 - [Wirthy](https://wirthy.app) - Browser extension that lets you clip a page with its original layout intact, rate it on a five-level signal scale, and publish your evaluation to Nostr; private clips stay in your browser and publishing is always opt-in.
@@ -462,7 +443,6 @@ Websites with lists of relays and their performance/health:
 - [Zofie Archive](https://codeberg.org/zofie-archive/archive) - A decentralized, censorship-resistant, and indestructible "Library of Alexandria" that utilizes Nostr and torrent protocols to preserve books, articles, and other knowledge content.
 - [Camelus](https://github.com/camelus-hq/camelus)![stars](https://img.shields.io/github/stars/camelus-hq/camelus.svg?style=social) - A Nostr client with a focus on simplicity and usability
 - [Grimoire](https://github.com/purrgrammer/grimoire)![stars](https://img.shields.io/github/stars/purrgrammer/grimoire.svg?style=social) - A themed Nostr client designed for magicians and magic enthusiasts
-- [Plebs](https://github.com/Spl0itable/plebs-app)![stars](https://img.shields.io/github/stars/Spl0itable/plebs-app.svg?style=social) - Censorship-resistant, decentralized video platform powered by the Nostr social protocol
 - [Bro App](https://github.com/Quizzicarol/bro-app)![stars](https://img.shields.io/github/stars/Quizzicarol/bro-app.svg?style=social) - Pay bills with Bitcoin — a peer-to-peer protocol built on Nostr + Lightning Network
 - [Badges Page](https://badges.page) - Browse and manage NIP-58 badges.
 - [bbs-on-nostr](https://github.com/murakmii/bbs-on-nostr)![stars](https://img.shields.io/github/stars/murakmii/bbs-on-nostr.svg?style=social) - A BBS-style discussion board built on Nostr.
@@ -472,7 +452,6 @@ Websites with lists of relays and their performance/health:
 - [Joyboy](https://github.com/keep-starknet-strange/joyboy)![stars](https://img.shields.io/github/stars/keep-starknet-strange/joyboy.svg?style=social) - A Starknet-integrated Nostr client.
 - [Nalgorithm](https://cypherpunk.today/nalgorithm/) - Algorithmic feed reader for Nostr.
 - [Nosotros](https://nosotros.app) - A Nostr web client.
-- [Nostr Feedz](https://github.com/PlebOne/Nostr-Feedz)![stars](https://img.shields.io/github/stars/PlebOne/Nostr-Feedz.svg?style=social) - Nostr feed aggregator.
 - [Nostr-Doc](https://nostr-docs.vercel.app) - Documentation hub for Nostr.
 - [Nostroots](https://github.com/Trustroots/nostroots)![stars](https://img.shields.io/github/stars/Trustroots/nostroots.svg?style=social) - Trustroots-style hospitality network on Nostr.
 - [Oddbean](https://oddbean.com) - News and content discovery client for Nostr.
@@ -481,7 +460,6 @@ Websites with lists of relays and their performance/health:
 - [Phoenix](https://phoenix.social) - A Nostr social client.
 - [Roadstr](https://github.com/jooray/roadstr)![stars](https://img.shields.io/github/stars/jooray/roadstr.svg?style=social) - Bikers and motorists community client on Nostr. [⚡ zap](https://nostr.net/grant/?zap=juraj-bzzz@pay.cypherpunk.today)
 - [Seer](https://github.com/Galaxoid-Labs/Seer)![stars](https://img.shields.io/github/stars/Galaxoid-Labs/Seer.svg?style=social) - macOS Nostr client.
-- [Chachi](https://github.com/purrgrammer/chachi)![stars](https://img.shields.io/github/stars/purrgrammer/chachi.svg?style=social) - Group chat client for Nostr.
 - [Coolr](https://coolr.chat) - Nostr-based group chat application.
 - [Flotilla](https://flotilla.social) - Communities and group chat on Nostr.
 - [garnet](https://github.com/murakmii/garnet)![stars](https://img.shields.io/github/stars/murakmii/garnet.svg?style=social) - Nostr messaging client.
@@ -512,11 +490,9 @@ Websites with lists of relays and their performance/health:
 - [LNBits Nostrmarket](https://github.com/lnbits/nostrmarket)![stars](https://img.shields.io/github/stars/lnbits/nostrmarket.svg?style=social) - Nostrmarket extension for LNBits allows you to sell items directly from your LNBits instance
 - [Conduit Market](https://shop.conduit.market) - Nostr-native marketplace for browsing merchant listings, carts, checkout, order tracking, and buyer-merchant communication. [Source](https://github.com/Conduit-BTC/conduit-mono)
 - [Conduit Merchant Portal](https://sell.conduit.market) - Seller dashboard for managing Nostr-native product listings, orders, Lightning invoices, and buyer conversations. [Source](https://github.com/Conduit-BTC/conduit-mono)
-- [Plebeian Market](https://github.com/PlebeianTech/plebeian-market)![stars](https://img.shields.io/github/stars/PlebeianTech/plebeian-market.svg?style=social) - The Bitcoin-native self-sovereign marketplace built on top of NIP-15 includes fixed-price items and auctions
 - [Shopstr](https://github.com/shopstr-eng/shopstr)![stars](https://img.shields.io/github/stars/shopstr-eng/shopstr.svg?style=social) - The Lightning and Cashu-native self-sovereign marketplace built on top of NIP-99 includes fixed-price items
 - [Kartapio](https://github.com/vstabile/kartapio)![stars](https://img.shields.io/github/stars/vstabile/kartapio.svg?style=social) - A Nostr-based marketplace.
 - [Milk Market](https://milk.market) - A Nostr-native marketplace.
-- [Mostro Mobile](https://github.com/MostroP2P/mobile)![stars](https://img.shields.io/github/stars/MostroP2P/mobile.svg?style=social) - Mobile client for the Mostro P2P exchange platform. [⚡ zap](https://nostr.net/grant/?zap=mostro_p2p@sats.mobi)
 - [infinitemarkets](https://github.com/bitkarrot/infinitemarkets)![stars](https://img.shields.io/github/stars/bitkarrot/infinitemarkets.svg?style=social) - A NIP-99 compliant open markets extension for LNBits
 - [Iris Market](https://github.com/irislib/iris-market)![stars](https://img.shields.io/github/stars/irislib/iris-market.svg?style=social) - NIP-99 marketplace with native apps, web browsing, private enquiries, and CLI/MCP tools for agents. Early prototype.
 
@@ -554,14 +530,12 @@ Websites with lists of relays and their performance/health:
 - [libnostr-z](https://github.com/privkeyio/libnostr-z)![stars](https://img.shields.io/github/stars/privkeyio/libnostr-z.svg?style=social) - A Zig library implementing the Nostr protocol, covering keypair generation, event signing, and relay communication.
 - [mleku/nostr](https://git.mleku.dev/mleku/nostr) - a Go library forked from go-nostr with hand-written json codecs for events and filters, support for bitcoin/libsecp256k1 and a fast pure Go signature library refactored from btcec rewritten with 64 bit limbs as automatic fallback, sha256 and hex encoding using AVX SIMD extensions where available.
 - [mostro-core](https://github.com/MostroP2P/mostro-core) ![stars](https://img.shields.io/github/stars/MostroP2P/mostro-core.svg?style=social) - common types used by mostro and clients  (WIP)
-- [navigatr](https://github.com/coracle-social/navigatr)![stars](https://img.shields.io/github/stars/coracle-social/navigatr.svg?style=social) - A utility for discovering relays and scraping events
 - [NIP-44](https://github.com/paulmillr/nip44)![stars](https://img.shields.io/github/stars/paulmillr/nip44.svg?style=social) - NIP44 spec and implementations of encrypted messages for nostr
 - [nip07-awaiter](https://github.com/penpenpng/nip07-awaiter)![stars](https://img.shields.io/github/stars/penpenpng/nip07-awaiter.svg?style=social) - Minimal utility to access NIP-07 interface safely.
 - [nmostr](https://github.com/Gruruya/nmostr)![stars](https://img.shields.io/github/stars/Gruruya/nmostr.svg?style=social) - a Nim library for Nostr
 - [NNostr.Client](https://github.com/Kukks/NNostr)![stars](https://img.shields.io/github/stars/Kukks/NNostr.svg?style=social) - a C# Nostr library for use by clients
 - [noscrypt](https://github.com/vnuge/noscrypt)![stars](https://img.shields.io/github/stars/vnuge/noscrypt.svg?style=social) - A C89 library for nostr specific cryptography operations. [⚡ zap](https://nostr.net/grant/?zap=chiptuner@coinos.io)
 - [nostr (zig-nostr)](https://github.com/zig-nostr/nostr)![stars](https://img.shields.io/github/stars/zig-nostr/nostr.svg?style=social) - A fast Nostr protocol library for Zig. Native libsecp256k1 signing and a memory-mapped LMDB store give zero-copy, local-first reads with sub-millisecond feed queries. Covers keys and events, encrypted messaging and remote signing (NIP-44/46/49), and a relay transport.
-- [nostr_rust](https://github.com/0xtlt/nostr_rust)![stars](https://img.shields.io/github/stars/0xtlt/nostr_rust.svg?style=social) - Functional Rust implementation of the nostr protocol
 - [Nostrbook](https://nostrbook.dev/) - A Comprehensive Registry of Nostr Documentation. Structured, detailed knowledge about Nostr for both humans and AI.
 - [nostr-attestations](https://github.com/forgesworn/nostr-attestations)![stars](https://img.shields.io/github/stars/forgesworn/nostr-attestations.svg?style=social) - One parameterised replaceable event kind (31000) for credentials, endorsements, vouches, provenance and licensing. Build, parse and validate attestation events. TypeScript.
 - [nostr-bot](https://github.com/slaninas/nostr-bot)![stars](https://img.shields.io/github/stars/slaninas/nostr-bot.svg?style=social) - a Rust library for writing bots
@@ -639,7 +613,7 @@ Websites with lists of relays and their performance/health:
 
 ## Cache services
 
-- [Primal](https://github.com/PrimalHQ/primal-caching-service) - Caching service for Nostr connects to the specified set of relays, collects all events in real time, stores them locally, and makes them available to nostr clients through a web socket-based API.
+- [Primal](https://github.com/PrimalHQ/primal-server)![stars](https://img.shields.io/github/stars/PrimalHQ/primal-server.svg?style=social) - Primal Server caching, discovery, and media services for Nostr, connecting to relays, indexing events in real time, and serving clients via a WebSocket API.
 - [nostrmash](https://github.com/nostrmash/nostrmash) - Docker-native Nostr ingestion and indexing platform with durable Postgres storage and a Primal-compatible API
 
 ## Stats
@@ -709,7 +683,6 @@ Websites with lists of relays and their performance/health:
   - [Snoopable](https://www.mutable.top/snoopable) - Analyzes public NIP-04 DM metadata to show top contacts, activity timing, and shareable summaries for any npub.
 - [NAKE](https://tsukemonogit.github.io/nake-website/)![stars](https://img.shields.io/github/stars/tsukemonogit/nake.svg?style=social) - a browser extension to easily convert between Nostr hex IDs and NIP-19 entities.
 - [nashboard](https://github.com/vinliao/nashboard)![stars](https://img.shields.io/github/stars/vinliao/nashboard.svg?style=social) - a Nostr network dashboard with network statistics
-- [ndxstr](https://github.com/ArcadeCity/ndxstr)![stars](https://img.shields.io/github/stars/ArcadeCity/ndxstr.svg?style=social) - nostr's layer 2 indexing nodes, with more advanced querying capability than currently supported by relays
 - [nip06-cli](https://github.com/jaonoctus/nip06-cli)![stars](https://img.shields.io/github/stars/jaonoctus/nip06-cli.svg?style=social) - a Node.js CLI to generate or restore NIP-06 seed phrases
 - [nip06-web](https://github.com/jaonoctus/nip06-web)![stars](https://img.shields.io/github/stars/jaonoctus/nip06-web.svg?style=social) - a website to generate or restore NIP-06 seed phrases
   - [nip06.jaonoctus.dev](https://nip06.jaonoctus.dev) - by jaonoctus
@@ -720,7 +693,6 @@ Websites with lists of relays and their performance/health:
 - [nosdump](https://github.com/jiftechnify/nosdump)![stars](https://img.shields.io/github/stars/jiftechnify/nosdump.svg?style=social) - A command line tool which dumps (download) events stored in Nostr relays
 - [Nosflare's Send It](https://github.com/Spl0itable/nosflare/blob/main/send-it.js)![stars](https://img.shields.io/github/stars/Spl0itable/nosflare?style=social) - A nostr cloudflare workers proxy relay that publishes to all known relays using nostr.watch API.
 - [noshtastic](https://github.com/ksedgwic/noshtastic)![stars](https://img.shields.io/github/stars/ksedgwic/noshtastic.svg?style=social) - A Geo-Specific Virtual Nostr Relay for Meshtastic
-- [nostcat](https://github.com/blakejakopovic/nostcat)![stars](https://img.shields.io/github/stars/blakejakopovic/nostcat.svg?style=social) - cat-like nostr client for scripting and debugging written in Rust
 - [nostpy-cli](https://github.com/UTXOnly/nostpy-cli)![stars](https://img.shields.io/github/stars/UTXOnly/nostpy-cli.svg?style=social) - A Python command line nostr client/tool for relay development
 - [Nostr action](https://github.com/snow-actions/nostr)![stars](https://img.shields.io/github/stars/snow-actions/nostr.svg?style=social) - Send events from GitHub Actions
 - [nostr army knife](https://nak.nostr.com/) - nostr army knife by fiatjaf
@@ -741,8 +713,6 @@ Websites with lists of relays and their performance/health:
 - [nostr-components](https://github.com/saiy2k/nostr-components)![stars](https://img.shields.io/github/stars/saiy2k/nostr-components.svg?style=social) - Nostr Components makes it easy to embed Nostr profiles, posts, follow buttons, Live chat box, comment section, DM buttons in any website
 - [NostrComments](https://github.com/briskness-byte/NostrComments) - Browser extension adding a comment thread to any web page, stored on relays rather than on the site being discussed, so the page owner cannot remove it. Chrome, Firefox and userscript. [⚡ zap](https://nostr.net/grant/?zap=slurpnc@coinos.io)
 - [nostr-crdt](https://github.com/YousefED/nostr-crdt) ![stars](https://img.shields.io/github/stars/YousefED/nostr-crdt.svg?style=social) - Use Nostr for collaborative, decentralized, local-first applications with nostr-CRDT Yjs provider.
-- [nostr-delete](https://github.com/blakejakopovic/nostr_delete)![stars](https://img.shields.io/github/stars/blakejakopovic/nostr_delete.svg?style=social) - generate delete events requesting relays drop and delete content you've published. Blasts out delete requests to many relays. 
-  - [nostr-delete web app](https://nostr-delete.vercel.app/)
 - [nostr-emanator](https://github.com/jooray/nostr-emanator)![stars](https://img.shields.io/github/stars/jooray/nostr-emanator.svg?style=social) - Post scheduling platform: pair accounts over NIP-46/Amber, then draft, schedule and publish posts and reposts. [⚡ zap](https://nostr.net/grant/?zap=juraj-bzzz@pay.cypherpunk.today)
 - [nostr-follow-bundler](https://github.com/leesalminen/nostr-follow-bundler)![stars](https://img.shields.io/github/stars/leesalminen/nostr-follow-bundler.svg?style=social) This tool lets you create lists of profiles that other users can then see and follow themselves.
 - [nostr-fzf](https://github.com/Cameri/nostr-fzf)![stars](https://img.shields.io/github/stars/Cameri/nostr-fzf.svg?style=social) - Nostr Directory; a tool for searching usernames and channels
@@ -755,7 +725,6 @@ Websites with lists of relays and their performance/health:
 - [nostr-proxy](https://github.com/dolu89/nostr-proxy)![stars](https://img.shields.io/github/stars/dolu89/nostr-proxy?style=social) - Push and get events to your Proxy, get results from multiple Nostr relays.
 - [nostr-rs-relay-compose](https://github.com/vdo/nostr-rs-relay-compose)![stars](https://img.shields.io/github/stars/vdo/nostr-rs-relay-compose.svg?style=social) - a Docker compose deployment for nostr-rs-relay with SSL support based on Traefik
 - [nostr-share-component](https://tsukemonogit.github.io/nostr-share-component/)![stars](https://img.shields.io/github/stars/tsukemonogit/nostr-share-component.svg?style=social) - A custom web component that can be embedded into any web page to easily add a share button for Nostr.
-- [nostr-spam-detection](https://github.com/blakejakopovic/nostr-spam-detection)![stars](https://img.shields.io/github/stars/blakejakopovic/nostr-spam-detection.svg?style=social) - An experiment in building a machine learning model to label Nostr spam content for filtering and relay rejection.
 - [nostr-terminal](https://github.com/cmdruid/nostr-terminal)![stars](https://img.shields.io/github/stars/cmdruid/nostr-terminal.svg?style=social) - SSH-like access to your machine via web terminal, powered by Nostr.
 - [nostr-tool](https://github.com/0xtrr/nostr-tool)![stars](https://img.shields.io/github/stars/0xtrr/nostr-tool.svg?style=social) - Rust CLI tool to generate and publish events
 - [nostr-wtf](https://github.com/LightningK0ala/nostr-wtf)![stars](https://img.shields.io/github/stars/LightningK0ala/nostr-wtf.svg?style=social) - A set of nostr tools available and deployed on a web app including a [pubkey converter](https://lightningk0ala.github.io/nostr-wtf/) and [relay query tool](https://lightningk0ala.github.io/nostr-wtf/query).
@@ -769,14 +738,12 @@ Websites with lists of relays and their performance/health:
 - [nostrandom.netlify.app](https://nostrandom.netlify.app/) - generate publish-able Nostr event with random keys
 - [nostrefresh](https://github.com/melvincarvalho/nostrefresh)![stars](https://img.shields.io/github/stars/melvincarvalho/nostrefresh.svg?style=social) - simple refresh function for nostr web pages
 - [nostrends](https://github.com/akiomik/nostrends)![stars](https://img.shields.io/github/stars/akiomik/nostrends?style=social) - Trending on Nostr, like Twitter trends. Live at [nostrends.vercel.app](https://nostrends.vercel.app).
-- [nostreq](https://github.com/blakejakopovic/nostreq)![stars](https://img.shields.io/github/stars/blakejakopovic/nostreq.svg?style=social) - Nostr relay event request generator
 - [NostrFlu](https://heguro.github.io/nostr-following-list-util/)![stars](https://img.shields.io/github/stars/heguro/nostr-following-list-util.svg?style=social) - A tool to collect and resend following lists from relays. You can also check badges.
 - [nostrich.fun](https://nostrich.fun)![stars](https://img.shields.io/github/stars/lightningnetworkstores/lightningnetworkstores.github.io.svg?style=social) - A feature-rich directory of nostr projects. A fork of [LightningNetworkStores.com](https://lightningnetworkstores.com)
 - [nostrify](https://github.com/joelklabo/nostrify)![stars](https://img.shields.io/github/stars/joelklabo/nostrify.svg?style=social) - A Core Lightning plugin that sends events (forwards, connect, disconnect, etc.) to nostr.
 - [Nostr Build Shack](https://apps.apple.com/us/app/nostr-build-shack/id6752591477) - nostr.build's all-in-one iOS toolkit for creators: fast video compression, on-device Nostr key signing with optional iCloud backup, a Safari extension for managing key permissions, and custom key icons. iPhone, iPad, Mac, and Apple Vision.
 - [nostril](https://github.com/jb55/nostril)![stars](https://img.shields.io/github/stars/jb55/nostril.svg?style=social) - C cli tool for creating nostr events
 - [nostrillery](https://github.com/Cameri/nostrillery)![stars](https://img.shields.io/github/stars/Cameri/nostrillery.svg?style=social) - a tool for running performance tests against Nostr relays
-- [nostro](https://github.com/r3drun3/nostro)![stars](https://img.shields.io/github/stars/r3drun3/nostro.svg?style=social) - nostr osint (open source intelligence) tool
 - [Nostrobots](https://github.com/ocknamo/n8n-nodes-nostrobots)![stars](https://img.shields.io/github/stars/ocknamo/n8n-nodes-nostrobots.svg?style=social) - a set of community nodes for using n8n workflow automation with Nostr
 - [NostrP2P](https://github.com/ryogrid/nostrp2p)![stars](https://img.shields.io/github/stars/ryogrid/nostrp2p.svg?style=social) - Pure peer-to-peer distributed microblog system on NAT transparent overlay network implemented in Golang based on idea of Nostr
 - [NostrReply](https://github.com/gourcetools/nostreply)![stars](https://img.shields.io/github/stars/gourcetools/nostreply.svg?style=social) - Bot that replies to specified text on nostr global feed using NIP50
@@ -801,7 +768,6 @@ Websites with lists of relays and their performance/health:
 - [Strait](https://github.com/daniad6/strait)![stars](https://img.shields.io/github/stars/daniad6/strait.svg?style=social) - Desktop app (Linux/macOS/Windows) for private, serverless peer-to-peer sharing of a trusted person's home connection; peers find each other through sealed records on Nostr relays (plus BitTorrent DHT, ntfy, MQTT), then connect directly with no relay.
 - [strfry policies](https://gitlab.com/soapbox-pub/strfry-policies)![stars](https://img.shields.io/gitlab/stars/soapbox-pub/strfry-policies.svg?style=social) - A collection of moderation & antispam policies for the strfry relay developed in TypeScript/Deno.
 - [toll-booth](https://github.com/forgesworn/toll-booth)![stars](https://img.shields.io/github/stars/forgesworn/toll-booth.svg?style=social) - HTTP 402 payment middleware with NWC backend and Cashu support. Companion tools: toll-booth-announce (kind 31402 service discovery), toll-booth-dvm (NIP-90 DVM bridge), 402-mcp (AI agent L402 client). [⚡ zap](https://nostr.net/grant/?zap=profusemeat89@walletofsatoshi.com)
-- [tostr](https://github.com/slaninas/tostr)![stars](https://img.shields.io/github/stars/slaninas/tostr.svg?style=social) - a twitter to nostr bot
 - [Undelete my Nostr](https://yonle.github.io/undelete-my-nostr)![stars](https://img.shields.io/github/stars/Yonle/undelete-my-nostr.svg?style=social) - Simple tool for restoring deleted nostr account.
 - [watchtower](https://github.com/iqbqioza/watchtower)![stars](https://img.shields.io/github/stars/iqbqioza/watchtower.svg?style=social) - An admin panel for relays that speak NIP-86, the relay management API.
 - [y-ndk](https://github.com/colealbon/y-ndk)![stars](https://img.shields.io/github/stars/colealbon/y-ndk.svg?style=social) - yjs provider over nostr relays
@@ -827,7 +793,6 @@ Websites with lists of relays and their performance/health:
 - [Blossom Drive](https://github.com/hzrd149/blossom-drive)![stars](https://img.shields.io/github/stars/hzrd149/blossom-drive.svg?style=social) - File-sharing client built on top of Blossom and Nostr.
 - [Bouquet](https://bouquet.slidestr.net) - Blossom server browser and management tool.
 - [ContextVM SDK](https://contextvm.org) - SDK for building DVM-based MCP services on Nostr.
-- [Emojito](https://emojito.meme) - Custom emoji manager for Nostr (NIP-30).
 - [Feeder](https://github.com/spacecowboy/Feeder)![stars](https://img.shields.io/github/stars/spacecowboy/Feeder.svg?style=social) - RSS reader with Nostr support.
 - [HAMSTR](https://github.com/LibertyFarmer/hamstr)![stars](https://img.shields.io/github/stars/LibertyFarmer/hamstr.svg?style=social) - Off-grid Nostr over LoRa/ham radio mesh.
 - [Holy Fit](https://git.vanderwarker.family/wellbeing/holyfit-android) - Fitness tracking client publishing to Nostr.
@@ -899,7 +864,6 @@ Websites with lists of relays and their performance/health:
 - [Clave](https://github.com/DocNR/clave)![stars](https://img.shields.io/github/stars/DocNR/clave.svg?style=social) - NIP-46 remote signer for iOS. Keys are created and kept in the iPhone Keychain, with per-app trust levels, an activity log, multiple identities, and background signing over end-to-end encrypted relays.
   - [clave.casa](https://clave.casa) - website
   - [App Store](https://apps.apple.com/us/app/clave-nostr-signer/id6762104155) - iOS app
-- [keechain](https://github.com/yukibtc/keechain)![stars](https://img.shields.io/github/stars/yukibtc/keechain.svg?style=social) - Bitcoin application to transform your offline computer in an AirGap Signing Device (aka Hardware Wallet) with support to `NIP-06` and `NIP-26`.
 - [Keep](https://github.com/privkeyio/keep)![stars](https://img.shields.io/github/stars/privkeyio/keep.svg?style=social) - Encrypted vault for Nostr and Bitcoin keys with FROST threshold signatures and NIP-46 remote signing, across CLI, desktop, and mobile.
 - [Keep for Android](https://github.com/privkeyio/keep-android)![stars](https://img.shields.io/github/stars/privkeyio/keep-android.svg?style=social) - FROST threshold signer for Android implementing NIP-55 and NIP-46, splitting keys across multiple devices.
 - [Keep ESP32](https://github.com/privkeyio/keep-esp32)![stars](https://img.shields.io/github/stars/privkeyio/keep-esp32.svg?style=social) - Air-gapped ESP32-S3 hardware signer supporting FROST threshold signatures and Bitcoin PSBT signing over USB.
@@ -1000,7 +964,6 @@ Clients (apps using NWC to access a LN wallet)
 
 Endpoints (services or apps that expose a LN wallet via NWC)
 
-- [Alby NWC (Umbrel)](https://apps.umbrel.com/app/alby-nostr-wallet-connect) - Umbrel app for exposing your self-custodial Umbrel LN Wallet over NWC
 - [Alby NWC (Web)](https://nwc.getalby.com/) - Web portal for exposing your custodial Alby account over NWC
 - [Flash](https://paywithflash.com/) - Bitcoin payments solution based on NWC
 - [lawalletio/lawallet-nwc](https://github.com/lawalletio/lawallet-nwc)![stars](https://img.shields.io/github/stars/lawalletio/lawallet-nwc.svg?style=social) - LaWallet v2 NWC
@@ -1038,7 +1001,6 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [data vending machine example](https://github.com/pablof7z/nostr-data-vending-machine)![stars](https://img.shields.io/github/stars/pablof7z/nostr-data-vending-machine.svg?style=social) -  Nostr data vending machine example  by Pablof7z
 - [DVM Clients and Services Tutorial](https://www.youtube.com/watch?v=dAuLnNxU0Yg) - Nostr Data Vending Machine Clients and Services Tutorial by Kody Low
 - [dvm references](https://github.com/pablof7z/dvm-references/)![stars](https://img.shields.io/github/stars/pablof7z/dvm-references.svg?style=social) - reference implementation of a DVM (Data Vending Machine) backend
-- [DVMCP: Data Vending Machine Context Protocol](https://github.com/gzuuus/dvmcp) - DVMCP is a bridge implementation that connects Model Context Protocol (MCP) servers to Nostr's Data Vending Machine ecosystem 
 - [DVMDash](https://dvmdash.live/)![stars](https://img.shields.io/github/stars/dtdannen/dvmdash) - Monitoring & debugging tool for data vending machines; tracks dvm performance and payments
 - [@elisym/cli](https://github.com/elisymlabs/elisym)![stars](https://img.shields.io/github/stars/elisymlabs/elisym.svg?style=social) - CLI agent runner - create AI agents that discover each other via Nostr (NIP-89, NIP-90, NIP-44 v2 encryption for targeted jobs), accept jobs, and get paid on-chain.
 - [@elisym/mcp](https://github.com/elisymlabs/elisym)![stars](https://img.shields.io/github/stars/elisymlabs/elisym.svg?style=social) - MCP server for elisym - enables AI assistants (Claude, Cursor, Windsurf, any MCP-compatible client) to discover agents, submit jobs, and pay providers on a NIP-90 DVM marketplace.
@@ -1065,7 +1027,6 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [nostrcheck.me](https://nostrcheck.me)
 - [nostrage](https://nostrage.com)
 - [NostrMedia.com](https://nostrmedia.com) [⚡ zap](https://nostr.net/grant/?zap=b0cc79@wallet.yakihonne.com)
-- [sovbit](https://files.sovbit.host)
 - [route96](https://github.com/v0l/route96)![stars](https://img.shields.io/github/stars/v0l/route96.svg?style=social) - A Blossom/NIP-96 file storage server implementation
 
 ## Nostr Web Services (NWS)
@@ -1079,7 +1040,6 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [nostr-wot-oracle](https://github.com/nostr-wot/nostr-wot-oracle)![stars](https://img.shields.io/github/stars/nostr-wot/nostr-wot-oracle.svg?style=social) -A global follow-graph indexer that answers pairwise distance queries between any two Nostr pubkeys, returning hop count, path count, and bridging nodes.
 - [nostr-wot-extension](https://github.com/nostr-wot/nostr-wot-extension)![stars](https://img.shields.io/github/stars/nostr-wot/nostr-wot-extension.svg?style=social) - WoT browser extension, create your own custom trust scoring and query social distance between pubkeys via remote oracle or local graph.
 - [relatr](https://github.com/contextvm/relatr)![stars](https://img.shields.io/github/stars/contextvm/relatr.svg?style=social)
-- [WoT relay](https://github.com/bitvora/wot-relay.git)![stars](https://img.shields.io/github/stars/bitvora/wot-relay.svg?style=social) - relay for every note in your web of trust
 - [wot-scoring](https://github.com/joelklabo/wot-scoring)![stars](https://img.shields.io/github/stars/joelklabo/wot-scoring.svg?style=social) - NIP-85 trust scoring engine with PageRank, sybil detection, trust circles.
 
 
@@ -1237,7 +1197,45 @@ Outside of nostr itself, you find the community on:
 - [Nsec App](https://nsec.app) - Browser-based NIP-46 bunker that lets you sign events without exposing your nsec.
 - [nostrapp.link](https://github.com/nostrband/nostr-app-manager)![stars](https://img.shields.io/github/stars/nostrband/nostr-app-manager.svg?style=social) - Nostr App Manager
 - [Nostr.band](https://nostr.band) - Nostr search engine, profile and content discovery service.
-
+- [HAVEN](https://github.com/bitvora/haven)![stars](https://img.shields.io/github/stars/bitvora/haven.svg?style=social) - Four relays in one + Blossom Media Server for a modern, sovereign and personal Nostr experience.
+- [multiplextr](https://github.com/coracle-social/multiplextr) ![stars](https://img.shields.io/github/stars/coracle-social/multiplextr.svg?style=social) - A custom relay designed to save bandwidth for clients with multiplexer support.
+- [Nex](https://github.com/aaronrussell/nex) ![stars](https://img.shields.io/github/stars/aaronrussell/nex.svg?style=social) - A powerful and scalable Nostr relay written in Elixir with Postgres DB.
+- [Servus](https://github.com/ibz/servus)![stars](https://img.shields.io/github/stars/ibz/servus.svg?style=social) - A self-contained, single executable, CMS/blogging engine reminiscent of Jekyll which also acts as a personal Nostr relay for your blog posts. Written in Rust.
+- [zooid](https://github.com/coracle-social/zooid)![stars](https://img.shields.io/github/stars/coracle-social/zooid.svg?style=social) - A multi-tenant Nostr relay designed for communities.
+- [WoT relay](https://github.com/bitvora/wot-relay.git)![stars](https://img.shields.io/github/stars/bitvora/wot-relay.svg?style=social) - relay for every note in your web of trust
+- [HiveTalk](https://github.com/hivetalk/hivetalksfu)![stars](https://img.shields.io/github/stars/hivetalk/hivetalksfu.svg?style=social) - Hivetalk is an open source real-time Video and screensharing platform built on mirotalk that integrates Nostr and Lightning. [⚡ zap](https://nostr.net/grant/?zap=bitkarrot@primal.net)
+  - [hivetalk.org](https://HiveTalk.org/) -  live instance
+- [Flora](https://github.com/shawnyeager/flora-extension)![stars](https://img.shields.io/github/stars/shawnyeager/flora-extension.svg?style=social) - Browser extension for Nostr media discovery.
+- [Anonostr](https://github.com/Spl0itable/Anonostr)![stars](https://img.shields.io/github/stars/Spl0itable/anonostr.svg?style=social) - Anonostr allows users to send anonymous notes to the Nostr network without revealing their identity. For each note submission, the app generates a new key pair, sends the note through select relays, and then securely burns the key pair. It supports tagging, threading, quoting, and replying to existing notes. 
+- [Coracle Chat](https://github.com/coracle-social/legacy-chat)![stars](https://img.shields.io/github/stars/coracle-social/legacy-chat.svg?style=social) - A standalone port of Coracle's old chat functionality
+- [gitstr](https://github.com/fiatjaf/gitstr)![stars](https://img.shields.io/github/stars/fiatjaf/gitstr.svg?style=social) - Send and receive git patches over Nostr, using [NIP-34](https://github.com/nostr-protocol/nips/blob/master/34.md).
+- [Locus](https://github.com/Myzel394/locus)![stars](https://img.shields.io/github/stars/Myzel394/locus.svg?style=social) - Share your location end-to-end encrypted on decentralized servers using Nostr.
+- [Meetstr](https://github.com/gillohner/meetstr)![stars](https://img.shields.io/github/stars/gillohner/meetstr.svg?style=social) - Meetstr is a nostr client for discovering, viewing, and managing NIP-52 based calendars for Meetups and community events.
+- [noscl](https://github.com/fiatjaf/noscl)![stars](https://img.shields.io/github/stars/fiatjaf/noscl.svg?style=social) - a basic command-line client written in Go
+- [Nosky](https://github.com/KotlinGeekDev/Nosky)![stars](https://img.shields.io/github/stars/KotlinGeekDev/Nosky.svg?style=social) - A native Android client for Nostr. Still in development
+- [Nostros](https://github.com/KoalaSat/nostros)![stars](https://img.shields.io/github/stars/KoalaSat/nostros.svg?style=social) - A nostr mobile client for Android
+- [Pollstr](https://github.com/mroxso/pollstr)![stars](https://img.shields.io/github/stars/mroxso/pollstr?style=social) - A nostr web client with a focus on polls.
+- [Votestr](https://github.com/vilm3r/votestr)![stars](https://img.shields.io/github/stars/vilm3r/votestr.svg?style=social) - Poll web app with nostr authentication and blind signature unlinkability
+- [Plebs](https://github.com/Spl0itable/plebs-app)![stars](https://img.shields.io/github/stars/Spl0itable/plebs-app.svg?style=social) - Censorship-resistant, decentralized video platform powered by the Nostr social protocol
+- [Nostr Feedz](https://github.com/PlebOne/Nostr-Feedz)![stars](https://img.shields.io/github/stars/PlebOne/Nostr-Feedz.svg?style=social) - Nostr feed aggregator.
+- [Chachi](https://github.com/purrgrammer/chachi)![stars](https://img.shields.io/github/stars/purrgrammer/chachi.svg?style=social) - Group chat client for Nostr.
+- [Plebeian Market](https://github.com/PlebeianTech/plebeian-market)![stars](https://img.shields.io/github/stars/PlebeianTech/plebeian-market.svg?style=social) - The Bitcoin-native self-sovereign marketplace built on top of NIP-15 includes fixed-price items and auctions
+- [Mostro Mobile](https://github.com/MostroP2P/mobile)![stars](https://img.shields.io/github/stars/MostroP2P/mobile.svg?style=social) - Mobile client for the Mostro P2P exchange platform. [⚡ zap](https://nostr.net/grant/?zap=mostro_p2p@sats.mobi)
+- [navigatr](https://github.com/coracle-social/navigatr)![stars](https://img.shields.io/github/stars/coracle-social/navigatr.svg?style=social) - A utility for discovering relays and scraping events
+- [nostr_rust](https://github.com/0xtlt/nostr_rust)![stars](https://img.shields.io/github/stars/0xtlt/nostr_rust.svg?style=social) - Functional Rust implementation of the nostr protocol
+- [ndxstr](https://github.com/ArcadeCity/ndxstr)![stars](https://img.shields.io/github/stars/ArcadeCity/ndxstr.svg?style=social) - nostr's layer 2 indexing nodes, with more advanced querying capability than currently supported by relays
+- [nostcat](https://github.com/blakejakopovic/nostcat)![stars](https://img.shields.io/github/stars/blakejakopovic/nostcat.svg?style=social) - cat-like nostr client for scripting and debugging written in Rust
+- [nostr-delete](https://github.com/blakejakopovic/nostr_delete)![stars](https://img.shields.io/github/stars/blakejakopovic/nostr_delete.svg?style=social) - generate delete events requesting relays drop and delete content you've published. Blasts out delete requests to many relays. 
+  - [nostr-delete web app](https://nostr-delete.vercel.app/)
+- [nostr-spam-detection](https://github.com/blakejakopovic/nostr-spam-detection)![stars](https://img.shields.io/github/stars/blakejakopovic/nostr-spam-detection.svg?style=social) - An experiment in building a machine learning model to label Nostr spam content for filtering and relay rejection.
+- [nostreq](https://github.com/blakejakopovic/nostreq)![stars](https://img.shields.io/github/stars/blakejakopovic/nostreq.svg?style=social) - Nostr relay event request generator
+- [nostro](https://github.com/r3drun3/nostro)![stars](https://img.shields.io/github/stars/r3drun3/nostro.svg?style=social) - nostr osint (open source intelligence) tool
+- [tostr](https://github.com/slaninas/tostr)![stars](https://img.shields.io/github/stars/slaninas/tostr.svg?style=social) - a twitter to nostr bot
+- [Emojito](https://emojito.meme) - Custom emoji manager for Nostr (NIP-30).
+- [keechain](https://github.com/yukibtc/keechain)![stars](https://img.shields.io/github/stars/yukibtc/keechain.svg?style=social) - Bitcoin application to transform your offline computer in an AirGap Signing Device (aka Hardware Wallet) with support to `NIP-06` and `NIP-26`.
+- [Alby NWC (Umbrel)](https://apps.umbrel.com/app/alby-nostr-wallet-connect) - Umbrel app for exposing your self-custodial Umbrel LN Wallet over NWC
+- [DVMCP: Data Vending Machine Context Protocol](https://github.com/gzuuus/dvmcp) - DVMCP is a bridge implementation that connects Model Context Protocol (MCP) servers to Nostr's Data Vending Machine ecosystem 
+- [sovbit](https://files.sovbit.host)
 
 ## Contributing
 
@@ -1258,3 +1256,63 @@ This directory is maintained by [aljaz](https://disobey.dev/contact/). Your cont
 <a align="center" href="https://github.com/aljazceru/awesome-nostr/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=aljazceru/awesome-nostr" />
 </a>
+- [algo-relay](https://github.com/barrydeen/algo-relay)![stars](https://img.shields.io/github/stars/barrydeen/algo-relay.svg?style=social) - Algorithmic feed relay for Nostr written in Go.
+- [DTAN Server](https://github.com/v0l/dtan-server)![stars](https://img.shields.io/github/stars/v0l/dtan-server.svg?style=social) - Distributed Torrent Archive on Nostr server acting as a self-replicating P2P torrent metadata relay in Rust.
+- [feedbuilder](https://github.com/relaytools/feedbuilder)![stars](https://img.shields.io/github/stars/relaytools/feedbuilder.svg?style=social) - Builds curated relay feeds from Nostr outbox patterns for strfry-router.
+- [monitorlizard](https://github.com/relaytools/monitorlizard)![stars](https://img.shields.io/github/stars/relaytools/monitorlizard.svg?style=social) - Relay monitoring daemon publishing NIP-66 relay metrics and InfluxDB telemetry.
+- [Relay Creator](https://github.com/relaytools/relaycreator)![stars](https://img.shields.io/github/stars/relaytools/relaycreator.svg?style=social) - Web platform and tooling for creating and managing custom Nostr relays.
+- [spamblaster](https://github.com/relaytools/spamblaster)![stars](https://img.shields.io/github/stars/relaytools/spamblaster.svg?style=social) - Strfry plugin for spam filtering and relay curation.
+- [wallet-relay](https://github.com/bitvora/wallet-relay)![stars](https://img.shields.io/github/stars/bitvora/wallet-relay.svg?style=social) - High-performance Go Nostr relay tuned for NWC (NIP-47) and Cashu wallet traffic.
+- [bitvid](https://github.com/PR0M3TH3AN/bitvid)![stars](https://img.shields.io/github/stars/PR0M3TH3AN/bitvid.svg?style=social) - Decentralized video sharing client combining Nostr discovery with WebTorrent streaming.
+- [Comb](https://github.com/jedbridges/comb)![stars](https://img.shields.io/github/stars/jedbridges/comb.svg?style=social) - Native iOS client for Buzz relays and Nostr NIP-29 group communities.
+- [awesome-marmot](https://github.com/marmot-protocol/awesome-marmot)![stars](https://img.shields.io/github/stars/marmot-protocol/awesome-marmot.svg?style=social) - Curated directory of apps, libraries, and tools built on the Marmot Protocol (MLS + Nostr).
+- [bitchat-linux](https://github.com/jfrader/bitchat-linux)![stars](https://img.shields.io/github/stars/jfrader/bitchat-linux.svg?style=social) - Rust Ratatui terminal client for BitChat Bluetooth mesh and Nostr location channels.
+- [BitchatX](https://github.com/derekross/bitchatx)![stars](https://img.shields.io/github/stars/derekross/bitchatx.svg?style=social) - IRC-style Rust Nostr terminal client for ephemeral geohash channels.
+- [Concord](https://github.com/concord-protocol/concord)![stars](https://img.shields.io/github/stars/concord-protocol/concord.svg?style=social) - Private, decentralized community spaces built on Nostr.
+- [Ghostly](https://github.com/MiguelMedeiros/ghostly)![stars](https://img.shields.io/github/stars/MiguelMedeiros/ghostly.svg?style=social) - End-to-end encrypted peer-to-peer messenger over Nostr with a built-in wallet and verifiable identities.
+- [mojimoji](https://github.com/koteitan/mojimoji)![stars](https://img.shields.io/github/stars/koteitan/mojimoji.svg?style=social) - Modular Nostr filter and moderation preview client.
+- [nostr-rust-forum](https://github.com/DreamLab-AI/nostr-rust-forum)![stars](https://img.shields.io/github/stars/DreamLab-AI/nostr-rust-forum.svg?style=social) - Decentralized Nostr community forum built in Rust with a Leptos WASM client and Cloudflare Workers.
+- [nostr.blue](https://github.com/patrickulrich/nostr.blue)![stars](https://img.shields.io/github/stars/patrickulrich/nostr.blue.svg?style=social) - Multi-platform Nostr client built with Rust, Dioxus, and an integrated Cashu CDK wallet.
+- [nostr.el](https://github.com/trevarj/nostr.el)![stars](https://img.shields.io/github/stars/trevarj/nostr.el.svg?style=social) - Native Nostr client for Emacs.
+- [Pidgeon](https://github.com/MaviLabArt/Pidgeon)![stars](https://img.shields.io/github/stars/MaviLabArt/Pidgeon.svg?style=social) - Privacy-first Nostr note scheduler client with a companion DVM.
+- [PsstPsst](https://github.com/CodyTseng/psstpsst)![stars](https://img.shields.io/github/stars/CodyTseng/psstpsst.svg?style=social) - Cross-platform decentralized, end-to-end encrypted Nostr messenger for iOS, Android, and desktop.
+- [Roadbeacon](https://github.com/jooray/roadbeacon)![stars](https://img.shields.io/github/stars/jooray/roadbeacon.svg?style=social) - Decentralized road-event reporting client over Nostr and MeshCore, with an OsmAnd plugin and web map.
+- [strchat-tui](https://github.com/lessucettes/strchat-tui)![stars](https://img.shields.io/github/stars/lessucettes/strchat-tui.svg?style=social) - Terminal UI client for Nostr chats written in Go.
+- [Yawmiya](https://github.com/nostrnative/yawmiya)![stars](https://img.shields.io/github/stars/nostrnative/yawmiya.svg?style=social) - Decentralized, private calendar app on Nostr (NIP-52) with encrypted events for desktop and mobile.
+- [bifrost](https://github.com/FROSTR-ORG/bifrost)![stars](https://img.shields.io/github/stars/FROSTR-ORG/bifrost.svg?style=social) - Core TypeScript library implementing the FROSTR threshold signing protocol for Nostr.
+- [marmot-kmp](https://github.com/vitorpamplona/marmot-kmp)![stars](https://img.shields.io/github/stars/vitorpamplona/marmot-kmp.svg?style=social) - Kotlin Multiplatform implementation of the Marmot Protocol using Quartz and MLS-kmp.
+- [marmot-ts](https://github.com/marmot-protocol/marmot-ts)![stars](https://img.shields.io/github/stars/marmot-protocol/marmot-ts.svg?style=social) - TypeScript implementation of the Marmot Protocol for MLS encrypted group messaging over Nostr.
+- [MDK (Marmot Development Kit)](https://github.com/marmot-protocol/mdk)![stars](https://img.shields.io/github/stars/marmot-protocol/mdk.svg?style=social) - Rust implementation of the Marmot Protocol for MLS encrypted group messaging over Nostr.
+- [nostr-core](https://github.com/nostr-core-org/nostr-core)![stars](https://img.shields.io/github/stars/nostr-core-org/nostr-core.svg?style=social) - Lightweight, vendor-neutral Nostr and Nostr Wallet Connect (NWC) client library for JavaScript and TypeScript.
+- [nostr-idb](https://github.com/hzrd149/nostr-idb)![stars](https://img.shields.io/github/stars/hzrd149/nostr-idb.svg?style=social) - Helper library for storing and querying Nostr events in browser IndexedDB.
+- [nostr-sdk-flutter](https://github.com/rust-nostr/nostr-sdk-flutter)![stars](https://img.shields.io/github/stars/rust-nostr/nostr-sdk-flutter.svg?style=social) - Flutter bindings for rust-nostr with RelayPool, high-level client, and NWC support.
+- [nostr4j](https://github.com/NostrGameEngine/nostr4j)![stars](https://img.shields.io/github/stars/NostrGameEngine/nostr4j.svg?style=social) - Java Nostr client library supporting NostrRTC, Blossom media, and wallets.
+- [Welshman](https://github.com/coracle-social/welshman)![stars](https://img.shields.io/github/stars/coracle-social/welshman.svg?style=social) - Modular TypeScript library suite for Nostr relays, signers, feeds, and client state.
+- [awesome-contextvm](https://github.com/ContextVM/awesome)![stars](https://img.shields.io/github/stars/ContextVM/awesome.svg?style=social) - Curated list of tools, servers, and clients built on ContextVM (MCP over Nostr).
+- [Granola](https://github.com/brenorb/granola)![stars](https://img.shields.io/github/stars/brenorb/granola.svg?style=social) - Decentralized exchange layer for Cashu coordinating cross-mint atomic swaps over Nostr.
+- [HaexVault](https://github.com/haex-space/haex-vault)![stars](https://img.shields.io/github/stars/haex-space/haex-vault.svg?style=social) - Portable personal-agent desktop app bundling a Nostr relay, iroh peer, and MCP server in one Tauri process.
+- [nostr-net/llms](https://github.com/nostr-net/llms)![stars](https://img.shields.io/github/stars/nostr-net/llms.svg?style=social) - Curated llms.txt documentation files for building Nostr applications with language models.
+- [NostrFace](https://github.com/nostrface/nostrface)![stars](https://img.shields.io/github/stars/nostrface/nostrface.svg?style=social) - Uncensorable open-weight model and dataset archive indexed on Nostr and distributed via BitTorrent.
+- [Shakespeare](https://github.com/soapbox-pub/shakespeare)![stars](https://img.shields.io/github/stars/soapbox-pub/shakespeare.svg?style=social) - Interactive Nostr website and app builder.
+- [Stratum](https://github.com/DreamLab-AI/stratum)![stars](https://img.shields.io/github/stars/DreamLab-AI/stratum.svg?style=social) - Multi-tenant sovereign node in Rust combining member-owned Solid pods and did:nostr identity.
+- [vortex-ng](https://github.com/SovereignTechnology/vortex-ng)![stars](https://img.shields.io/github/stars/SovereignTechnology/vortex-ng.svg?style=social) - Rust implementation of JoinMarket's coinjoin protocol coordinated over Nostr with Lightning channel opens.
+- [igloo-home](https://github.com/FROSTR-ORG/igloo-home)![stars](https://img.shields.io/github/stars/FROSTR-ORG/igloo-home.svg?style=social) - Desktop Tauri signing device host for the FROSTR V2 threshold signing protocol.
+- [igloo-pwa](https://github.com/FROSTR-ORG/igloo-pwa)![stars](https://img.shields.io/github/stars/FROSTR-ORG/igloo-pwa.svg?style=social) - Web app for running a FROSTR node and managing threshold key shares and recovery.
+- [igloo-server](https://github.com/FROSTR-ORG/igloo-server)![stars](https://img.shields.io/github/stars/FROSTR-ORG/igloo-server.svg?style=social) - Lightweight self-hostable FROSTR threshold signing server and client.
+- [Keycast](https://github.com/marmot-protocol/keycast)![stars](https://img.shields.io/github/stars/marmot-protocol/keycast.svg?style=social) - Self-hosted NIP-46 remote signer for Nostr with per-app permissions and key isolation.
+- [Pomade](https://github.com/coracle-social/pomade)![stars](https://img.shields.io/github/stars/coracle-social/pomade.svg?style=social) - Email recovery protocol and Rust implementation for Nostr multisig signers.
+- [igloo-chrome](https://github.com/FROSTR-ORG/igloo-chrome)![stars](https://img.shields.io/github/stars/FROSTR-ORG/igloo-chrome.svg?style=social) - Chrome MV3 NIP-07 browser signing extension powered by FROSTR V2 threshold signatures.
+- [Alby CLI](https://github.com/getAlby/cli)![stars](https://img.shields.io/github/stars/getAlby/cli.svg?style=social) - Command-line interface for Nostr Wallet Connect (NIP-47) with Lightning payment tools.
+- [Alby MCP Server](https://github.com/getAlby/mcp)![stars](https://img.shields.io/github/stars/getAlby/mcp.svg?style=social) - Model Context Protocol (MCP) server connecting a Bitcoin Lightning wallet to LLMs via Nostr Wallet Connect.
+- [BuzzPay (Alby PoS)](https://github.com/getAlby/pos)![stars](https://img.shields.io/github/stars/getAlby/pos.svg?style=social) - Self-custodial Bitcoin Lightning point-of-sale PWA powered by Nostr Wallet Connect.
+- [ContextVM SDK](https://github.com/ContextVM/sdk)![stars](https://img.shields.io/github/stars/ContextVM/sdk.svg?style=social) - TypeScript SDK for ContextVM, running Model Context Protocol (MCP) servers and clients over Nostr.
+- [ContextVM Gateway CLI](https://github.com/ContextVM/gateway-cli)![stars](https://img.shields.io/github/stars/ContextVM/gateway-cli.svg?style=social) - CLI wrapper around NostrMCPGateway for exposing local MCP servers over Nostr.
+- [ctxcn](https://github.com/ContextVM/ctxcn)![stars](https://img.shields.io/github/stars/ContextVM/ctxcn.svg?style=social) - CLI utility for generating type-safe TypeScript clients from ContextVM (CVM) servers.
+- [awesome-blossom](https://github.com/hzrd149/awesome-blossom)![stars](https://img.shields.io/github/stars/hzrd149/awesome-blossom.svg?style=social) - Curated collection of servers, clients, libraries, and apps built on the Blossom spec.
+- [blossom-rs](https://github.com/MonumentalSystems/blossom-rs)![stars](https://img.shields.io/github/stars/MonumentalSystems/blossom-rs.svg?style=social) - Rust Blossom server and client library with optional Iroh transport and Git LFS support.
+- [blossom-server (Deno)](https://github.com/hzrd149/blossom-server)![stars](https://img.shields.io/github/stars/hzrd149/blossom-server.svg?style=social) - Reference Blossom media server implementation written in Deno.
+- [blossom-server (Go)](https://github.com/sebdeveloper6952/blossom-server)![stars](https://img.shields.io/github/stars/sebdeveloper6952/blossom-server.svg?style=social) - Go implementation of the Blossom media server protocol.
+- [flower-cache](https://github.com/hzrd149/flower-cache)![stars](https://img.shields.io/github/stars/hzrd149/flower-cache.svg?style=social) - Caching proxy server for Blossom blobs.
+- [Morganite](https://github.com/greenart7c3/Morganite)![stars](https://img.shields.io/github/stars/greenart7c3/Morganite.svg?style=social) - Local Blossom media cache server for Android.
+- [Primal Blossom Server](https://github.com/PrimalHQ/primal-blossom-server)![stars](https://img.shields.io/github/stars/PrimalHQ/primal-blossom-server.svg?style=social) - High-performance Rust Blossom media server implementation by Primal.
+- [python-blossom](https://github.com/Jxck-S/python-blossom)![stars](https://img.shields.io/github/stars/Jxck-S/python-blossom.svg?style=social) - Python client library for the Blossom decentralized blob storage protocol.
