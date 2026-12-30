@@ -144,6 +144,7 @@ of the public instances.
 - [hns-relay](https://github.com/keptlive/hns-relay)![stars](https://img.shields.io/github/stars/keptlive/hns-relay.svg?style=social) - Nostr relay with optional NIP-05 write admission for a domain suffix.
 - [nostrsearch](https://github.com/v0l/nostrsearch)![stars](https://img.shields.io/github/stars/v0l/nostrsearch.svg?style=social) - Full-archive Nostr relay with NIP-50 search over the entire event corpus.
 - [deadhop relay](https://github.com/deadhop/relay)![stars](https://img.shields.io/github/stars/deadhop/relay.svg?style=social) - Nostr relay for one deadhop service: ContextVM requests and NIP-42 AUTH, and refuses the rest.
+- [bloodstone](https://github.com/Psycarlo/bloodstone)![stars](https://img.shields.io/github/stars/Psycarlo/bloodstone.svg?style=social) - Self-hosted Nostr relay that stores events and serves them over WebSocket.
 
 ### Relay lists 
 Websites with lists of relays and their performance/health:
@@ -662,7 +663,6 @@ Websites with lists of relays and their performance/health:
 - [Bitrovas Adress-Wächter](https://primal.net/p/npub1kd59haefdhczt7g6wxxt97cyy88r3pyqq9xchrxrkrg8wgk88dsssxppdy) - Bitcoin address monitoring via encrypted Nostr DMs, with lookalike/poisoning alerts, paid via Lightning
 - [blogsync](https://github.com/canostrical/blogsync)![stars](https://img.shields.io/github/stars/canostrical/blogsync.svg?style=social) - Self-host blog articles from long-form notes e.g. via Caddy server.
 - [Bloom](https://github.com/Letdown2491/bloom)![stars](https://img.shields.io/github/stars/letdown2491/bloom.svg?style=social) - A file‑manager interface (edit metadata, share items, create shareable folders) for files and blobs stored on Blossom and NIP‑96 servers.
-  - [bloomapp.me](https://bloomapp.me/) - live instance
 - [File Blossom](https://qyronx.github.io/fileblossom/) - A browser based, serverless, encrypted file sharing site without any limit and privacy suite built on Nostr and Blossom.
 - [bray](https://github.com/forgesworn/bray)![stars](https://img.shields.io/github/stars/forgesworn/bray.svg?style=social) - Trust-aware Nostr MCP server for AI agents. 234 tools across identity, social, trust, dispatch, relay, marketplace, privacy, and encrypted access. Works with Claude, ChatGPT, Gemini, Cursor, or any MCP client.
 - [Bookmarkstr](https://bookmarkstr.pages.dev) - A browser extension for reading and managing nostr bookmarks
@@ -923,6 +923,7 @@ Websites with lists of relays and their performance/health:
 - [Keystache](https://github.com/nodetec/keystache)![stars](https://img.shields.io/github/stars/nodetec/keystache.svg?style=social) - Cross-platform Nostr signer.
 - [OAuth Bunker](https://github.com/flox1an/oauth-bunker)![stars](https://img.shields.io/github/stars/flox1an/oauth-bunker.svg?style=social) - OAuth-style NIP-46 bunker for Nostr.
 - [vador](https://vador.codeberg.page) - Nostr encrypted key vault and bunker (desktop). Based on [keep](https://github.com/privkeyio/keep) and egui.
+- [Favilla KEY](https://favillakey.io) - Firmware for a hardware Nostr signer that computes event ids and holds keys.
 
 ## Vanity pubkey mining
 - [glasnostr](https://github.com/eyelight/glasnostr)![stars](https://img.shields.io/github/stars/eyelight/glasnostr.svg?style=social) - CLI tool to mine a vanity prefix for your nostr npub
@@ -1027,7 +1028,6 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [nostdress](https://github.com/believethehype/nostdress)![stars](https://img.shields.io/github/stars/believethehype/nostdress.svg?style=social) - Lightning addresses server based on satdress. Adapted to work with Nostr features (NIP05, NIP57)
 - [Wallet of Satoshi](https://www.walletofsatoshi.com/) - Custodial lightning wallet
 - [zap_server](https://github.com/UTXOnly/zap_server)![stars](https://img.shields.io/github/stars/UTXOnly/zap_server.svg?style=social) - An LNURL server to recieve zaps to tor hosted node and generate kind 9735 zap receipt events
-- [Zebedee app](https://zebedee.io/app) - Zebedee's wallet/lightning app
 - [ZeusLN](https://github.com/ZeusLN/zeus)![stars](https://img.shields.io/github/stars/ZeusLN/zeus.svg?style=social) - A mobile Bitcoin/Lightning app for LND, Core Lightning, and Eclair node operators [⚡ zap](https://nostr.net/grant/?zap=tips@pay.zeusln.app)
 - [CDK](https://cashudevkit.org) - Cashu Development Kit for building ecash wallets and mints.
 - [eNuts](https://enuts.cash) - Cross-platform Cashu ecash wallet with Nostr integration.
@@ -1035,6 +1035,7 @@ Endpoints (services or apps that expose a LN wallet via NWC)
 - [Nutoff](https://github.com/gzuuus/nutoff-wallet)![stars](https://img.shields.io/github/stars/gzuuus/nutoff-wallet.svg?style=social) - Cashu wallet integrated with Nostr.
 - [Nutstash](https://wallet.nutstash.app) - Web-based Cashu ecash wallet with Nostr support.
 - [Purser](https://github.com/EthnTuttle/purser)![stars](https://img.shields.io/github/stars/EthnTuttle/purser.svg?style=social) - Lightning wallet with Nostr integration.
+- [anyzap](https://github.com/Lokuyow/anyzap)![stars](https://img.shields.io/github/stars/Lokuyow/anyzap.svg?style=social) - Embeddable widget that reads zap receipts for accounts, posts, pages, and relays.
   
 
 ## NIP-90 Data vending machines
