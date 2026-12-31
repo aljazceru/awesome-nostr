@@ -507,7 +507,7 @@ Websites with lists of relays and their performance/health:
 - [Nevermore](https://github.com/derekross/nevermore)![stars](https://img.shields.io/github/stars/derekross/nevermore.svg?style=social) - Desktop Nostr client with columns and web of trust.
 - [OpenFumes](https://github.com/ww4/openfumes)![stars](https://img.shields.io/github/stars/ww4/openfumes.svg?style=social) - Map of US gas prices reported by drivers as signed Nostr events.
 - [iolite](https://github.com/nogringo/iolite)![stars](https://img.shields.io/github/stars/nogringo/iolite.svg?style=social) - NIP-17 client where the identity key signs only what involves other people.
-- [VOQ](https://github.com/v33r1e/voq)![stars](https://img.shields.io/github/stars/v33r1e/voq.svg?style=social) - Serverless post-quantum Nostr/Tor messenger (X25519 + ML-KEM-1024 + Classic McEliece), Opus HD & 1.2 kbps Codec2 encrypted voice with DSP scrambler, Matrix-style E2E ASCII video calls, and FidoNet-style BBS echoes (Android, Linux, macOS, Windows; GPLv3).
+- [VOQ](https://github.com/v33r1e/voq)![stars](https://img.shields.io/github/stars/v33r1e/voq.svg?style=social) - Serverless post-quantum Nostr/Tor messenger (secp256k1 + ML-KEM-768 + HQC-128), Opus HD & 1.2 kbps Codec2 encrypted voice with DSP scrambler, Matrix-style E2E ASCII video calls, and FidoNet-style BBS echoes (Android, Linux, macOS, Windows; GPLv3).
   - [Website](https://v33r1e.github.io/voq/)
   - [Zapstore](https://zapstore.dev/apps/io.github.v33r1e.voq)
 
