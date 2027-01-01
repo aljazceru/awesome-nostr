@@ -507,6 +507,7 @@ Websites with lists of relays and their performance/health:
 - [Nevermore](https://github.com/derekross/nevermore)![stars](https://img.shields.io/github/stars/derekross/nevermore.svg?style=social) - Desktop Nostr client with columns and web of trust.
 - [OpenFumes](https://github.com/ww4/openfumes)![stars](https://img.shields.io/github/stars/ww4/openfumes.svg?style=social) - Map of US gas prices reported by drivers as signed Nostr events.
 - [iolite](https://github.com/nogringo/iolite)![stars](https://img.shields.io/github/stars/nogringo/iolite.svg?style=social) - NIP-17 client where the identity key signs only what involves other people.
+- [VOQ](https://github.com/v33r1e/voq)![stars](https://img.shields.io/github/stars/v33r1e/voq.svg?style=social) - Serverless Nostr messenger with Tor, encrypted voice, and BBS echoes.
 
 
 
