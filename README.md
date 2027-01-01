@@ -379,7 +379,7 @@ Websites with lists of relays and their performance/health:
 - [Nostros](https://github.com/KoalaSat/nostros)![stars](https://img.shields.io/github/stars/KoalaSat/nostros.svg?style=social) - A nostr mobile client for Android
 - [Nostrtium](https://github.com/pjv/nostrtium)![stars](https://img.shields.io/github/stars/pjv/nostrtium.svg?style=social) - Post to Nostr directly from within WordPress
 - [NostrPC](https://github.com/Mnpezz/NostrPC)![stars](https://img.shields.io/github/stars/Mnpezz/NostrPC.svg?style=social) - NostrPC reimagines Nostr not as another social media feed, but as a sovereign desktop OS in the browser [⚡ zap](https://nostr.net/grant/?zap=mnpezz@coinos.io)
-- [Nostru](https://github.com/i2dor/nostru) - A full Nostr client in Chrome's side panel, next to any page you visit: feed, private messages and groups, polls, lives, zaps, notes to yourself, and comments and highlights on web pages. Also a NIP-07 signer. No access to websites until you allow it. [⚡ zap](https://nostr.net/grant/?zap=admin@nostru.net)
+- [Nostru](https://github.com/i2dor/nostru)![stars](https://img.shields.io/github/stars/i2dor/nostru.svg?style=social) - Nostr client in Chrome's side panel, and a NIP-07 signer. [⚡ zap](https://nostr.net/grant/?zap=admin@nostru.net)
 - [noStrudel](https://github.com/hzrd149/nostrudel)![stars](https://img.shields.io/github/stars/hzrd149/nostrudel.svg?style=social) - hzrd149's personal nostr client. [⚡ zap](https://nostr.net/grant/?zap=nostrudel@npub.cash)
   - [nostrudel.ninja](https://nostrudel.ninja/) - live instance
 - [nostrweb](https://git.qcode.ch/nostr/nostrweb) - another Nostr web client in vanilla JS
