@@ -145,6 +145,7 @@ of the public instances.
 - [Relay Creator](https://github.com/relaytools/relaycreator)![stars](https://img.shields.io/github/stars/relaytools/relaycreator.svg?style=social) - Web platform and tooling for creating and managing custom Nostr relays.
 - [spamblaster](https://github.com/relaytools/spamblaster)![stars](https://img.shields.io/github/stars/relaytools/spamblaster.svg?style=social) - Strfry plugin for spam filtering and relay curation.
 - [wallet-relay](https://github.com/bitvora/wallet-relay)![stars](https://img.shields.io/github/stars/bitvora/wallet-relay.svg?style=social) - High-performance Go Nostr relay tuned for NWC (NIP-47) and Cashu wallet traffic.
+- [nomi](https://github.com/ocknamo/nomi)![stars](https://img.shields.io/github/stars/ocknamo/nomi.svg?style=social) - Self-hosted NIP-50 full-text search relay for kind 1 notes, written in Go on top of Quickwit, with CJK support and a web UI. Runs on Umbrel or Docker. [live instance](https://search.ocknamo.com/?lang=en)
 
 ### Relay lists 
 Websites with lists of relays and their performance/health:
